@@ -4,96 +4,108 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GanyanRadarı</title>
-  <style>
-    :root {
-      --bg: #0f131a;
-      --card: #171d27;
-      --card-2: #1e2633;
-      --text: #eef2f7;
-      --muted: #9aa7b8;
-      --accent: #f5b700;
-      --border: #2a3444;
-      --ok: #2ecc71;
-      --warn: #ff9f43;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      padding: 16px;
-    }
-    .topbar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 14px;
-    }
-    .brand { font-size: 20px; font-weight: 700; }
-    .controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-    select, input, button {
-      background: var(--card-2);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 8px 12px;
-      font-size: 14px;
-    }
-    button.vip-btn {
-      background: var(--accent);
-      color: #111;
-      font-weight: 700;
-      border: none;
-      cursor: pointer;
-    }
-    button.ghost-btn { cursor: pointer; }
-    .meta { color: var(--muted); font-size: 13px; margin-bottom: 14px; }
-    .kosu-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px;
-      margin-bottom: 14px;
-    }
-    .kosu-head {
-      display: flex;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 10px;
-      font-weight: 700;
-    }
-    .at-row {
-      display: flex;
-      justify-content: space-between;
-      padding: 6px 0;
-      border-bottom: 1px solid rgba(255,255,255,0.05);
-      font-size: 14px;
-    }
-    .at-row:last-child { border-bottom: none; }
-    .tahmin-box {
-      margin-top: 12px;
-      padding: 10px 12px;
-      border-radius: 10px;
-      background: var(--card-2);
-      border-left: 3px solid var(--accent);
-      font-size: 13px;
-      line-height: 1.5;
-    }
-    .tag-banko { color: var(--ok); font-weight: 700; }
-    .tag-surpriz { color: var(--warn); font-weight: 700; }
-    .kilit-box {
-      margin-top: 10px;
-      padding: 10px 12px;
-      border-radius: 10px;
-      background: rgba(245, 183, 0, 0.08);
-      border: 1px dashed rgba(245, 183, 0, 0.45);
-      font-size: 13px;
-      color: var(--accent);
-    }
-  </style>
+  <style><style>
+:root {
+  --bg: #090c12;
+  --card: #121824;
+  --card-2: #171f2e;
+  --text: #f1f5f9;
+  --muted: #8b9bb4;
+  --accent: #f5b942;
+  --ok: #22c55e;
+  --warn: #eab308;
+  --border: rgba(148, 163, 184, 0.16);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 14px;
+  background: radial-gradient(circle at top, #131b2c 0%, var(--bg) 55%);
+  color: var(--text);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.kosu-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 14px;
+  margin-bottom: 14px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+}
+
+.kosu-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+  font-weight: 700;
+}
+
+.at-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 6px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+  font-size: 14px;
+}
+
+.at-row:last-of-type { border-bottom: none; }
+
+.tahmin-box {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(245, 185, 66, 0.12), var(--card-2));
+  border: 1px solid rgba(245, 185, 66, 0.35);
+  display: grid;
+  gap: 7px;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+
+.tahmin-box span,
+.tahmin-box strong {
+  white-space: nowrap;
+}
+
+.tag-banko {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.tag-surpriz {
+  color: #38bdf8;
+  font-weight: 700;
+}
+
+.kilit-box {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--card-2);
+  border: 1px dashed rgba(245, 185, 66, 0.45);
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+</style>
 </head>
 <body>
   <div class="topbar">
