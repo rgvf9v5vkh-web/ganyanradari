@@ -180,9 +180,11 @@
     }
 
     function acModal() { vipModal.classList.add("open"); }
-    document.getElementById("openVipBtn").onclick = acModal;
-    document.getElementById("closeModalBtn").onclick = () => vipModal.classList.remove("open");
-    document.getElementById("unlockBtn").onclick = function (e) {
+document.getElementById("openVipBtn").onclick = acModal;
+document.getElementById("closeModalBtn").onclick = () => {
+  vipModal.classList.remove("open");
+};
+document.getElementById("unlockBtn").onclick = function (e) {
   if (e) e.preventDefault();
   const input = document.getElementById("codeInput");
   const girilen = (input ? input.value : "").trim().toUpperCase();
@@ -196,15 +198,6 @@
     alert("Kod hatalı. Test kodu: VIP2026");
   }
 };
-      if (document.getElementById("codeInput").value.trim().toUpperCase() === "VIP2026") {
-        vipAcik = true;
-        localStorage.setItem(STORAGE_KEY, "1");
-        vipModal.classList.remove("open");
-        render();
-      } else {
-        alert("Kod hatalı. Test kodu: VIP2026");
-      }
-    };
     hipSelect.onchange = render;
     yukle();
   </script>
