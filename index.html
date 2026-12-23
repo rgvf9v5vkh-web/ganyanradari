@@ -222,11 +222,11 @@ async function checkVipStatus() {
     
 
     function syncVipUI() {
-      const active = isVip();
-      document.getElementById("vipToggleBtn").textContent = active ? "VIP Aktif" : "VIP Aktif Et";
-      document.getElementById("vipLogoutBtn").style.display = active ? "inline-block" : "none";
-      document.getElementById("vipInput").style.display = active ? "none" : "inline-block";
-    }
+  const buyBtn = document.getElementById("vipBuyBtn");
+  const loginBtn = document.getElementById("vipLoginBtn");
+  if (buyBtn) buyBtn.style.display = isVipActive ? "none" : "";
+  if (loginBtn) loginBtn.textContent = isVipActive ? "VIP Aktif" : "Giriş Yap";
+}
 
     function renderHipodrom(hipodrom) {
       const container = document.getElementById("kosular");
