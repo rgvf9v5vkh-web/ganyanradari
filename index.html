@@ -151,7 +151,31 @@ async function checkVipStatus() {
     return false;
   }
 }
+function activateVipDemo() {
+  localStorage.setItem("vip_active", "1");
+  isVipActive = true;
+  syncVipUI();
+  if (typeof updateView === "function") updateView();
+}
 
+function logoutVipDemo() {
+  localStorage.removeItem("vip_active");
+  isVipActive = false;
+  syncVipUI();
+  if (typeof updateView === "function") updateView();
+}
+
+document.getElementById("vipBuyBtn")?.addEventListener("click", () => {
+  activateVipDemo();
+});
+
+document.getElementById("vipLoginBtn")?.addEventListener("click", () => {
+  if (isVipActive) {
+    logoutVipDemo();
+  } else {
+    activateVipDemo();
+  }
+});
 
     function formatOran(oran) {
       const n = Number(oran);
