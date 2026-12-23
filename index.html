@@ -195,6 +195,7 @@ document.getElementById("unlockBtn").onclick = function (e) {
       vipModal.classList.remove("open");
       const openBtn = document.getElementById("openVipBtn");
       if (openBtn) openBtn.textContent = "VIP Aktif";
+        document.title = vipAcik ? "VIP Aktif — GanyanRadarı" : "GanyanRadarı";
       if (bulten) {
         render();
       } else {
