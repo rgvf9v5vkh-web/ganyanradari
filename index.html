@@ -156,29 +156,33 @@
     }
 
     function renderTahminHTML(kosu, index) {
-      const unlocked = isVip() || index < 3;
-      if (!unlocked) {
-        return `<div class="kilit-box">Tahmin kilidi: Bu koşunun otomatik Banko / Plase / Sürpriz analizi için <strong>VIP2026</strong> girin.</div>`;
-      }
+  const unlocked = isVip() || index < 3;
+  if (!unlocked) {
+    return `<div class="kilit-box">Tahmin kilidi: Bu koşunun otomatik Banko / Plase / Sürpriz analizi için <strong>VIP2026</strong> girin.</div>`;
+  }
 
-      const { banko, plaseler, surpriz } = getOtoTahmin(kosu);
-      if (!banko) return "";
+  const { banko, plaseler, surpriz } = getOtoTahmin(kosu);
+  if (!banko) return "";
 
-      const plaseMetin = plaseler.length
-        ? plaseler.map(p => `${p.no}. ${p.ad} (${formatOran(p.oran)})`).join(", ")
-        : "-";
+  const fmtEtiket = (at) => {
+    const oranStr = formatOran(at.oran);
+    const agfStr = `%${at.agf ?? 0}`;
+    return oranStr !== "-"
+      ? `${at.no}. ${at.ad} (${oranStr} · AGF ${agfStr})`
+      : `${at.no}. ${at.ad} (AGF ${agfStr})`;
+  };
 
-      const surprizMetin = surpriz
-        ? `${surpriz.no}. ${surpriz.ad} (${formatOran(surpriz.oran)})`
-        : "-";
+  const plaseMetin = plaseler.length ? plaseler.map(fmtEtiket).join(", ") : "-";
+  const surprizMetin = surpriz ? fmtEtiket(surpriz) : "-";
 
-      return `
-        <div class="tahmin-box">
-          <div><span class="tag-banko">BANKO:</span> ${banko.no}. ${banko.ad} — Oran: ${formatOran(banko.oran)} | AGF: %${banko.agf ?? 0}</div>
-          <div><strong>PLASE:</strong> ${plaseMetin}</div>
-          <div><span class="tag-surpriz">SÜRPRİZ:</span> ${surprizMetin}</div>
-        </div>
-      `;
+  return `
+    <div class="tahmin-box">
+      <div><span class="tag-banko">BANKO:</span> ${fmtEtiket(banko)}</div>
+      <div><strong>PLASE:</strong> ${plaseMetin}</div>
+      <div><span class="tag-surpriz">SÜRPRİZ:</span> ${surprizMetin}</div>
+    </div>
+  `;
+}
     }
 
     function syncVipUI() {
