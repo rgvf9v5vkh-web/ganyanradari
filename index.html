@@ -189,10 +189,17 @@ document.getElementById("unlockBtn").onclick = function (e) {
   const input = document.getElementById("codeInput");
   const girilen = (input ? input.value : "").trim().toUpperCase();
 
-  if (girilen === "VIP2026") {
-    vipAcik = true;
-    localStorage.setItem(STORAGE_KEY, "1");
-    vipModal.classList.remove("open");
+      if (girilen === "VIP2026") {
+      vipAcik = true;
+      localStorage.setItem(STORAGE_KEY, "1");
+      vipModal.classList.remove("open");
+      const openBtn = document.getElementById("openVipBtn");
+      if (openBtn) openBtn.textContent = "VIP Aktif";
+      if (bulten) {
+        render();
+      } else {
+        yukle();
+      }
     render();
   } else {
     alert("Kod hatalı. Test kodu: VIP2026");
