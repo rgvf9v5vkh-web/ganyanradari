@@ -1,0 +1,29 @@
+{
+  "tarih": "23.12.2026",
+  "guncelleme": "17:51",
+  "hipodromlar": [
+    {
+      "ad": "İstanbul (Veliefendi)",
+      "kosular": [
+        {
+          "no": 1,
+          "saat": "14:30",
+          "mesafe": "1400 Sentetik",
+          "atlar": [
+            {
+              "no": 1,
+              "ad": "ÖRNEK FAVORİ",
+              "jokey": "A. Jokey",
+              "form": "1-1-2-1",
+              "agf": 42,
+              "idman": "800/48.9 çok rahat",
+              "genel_skor": 86.4,
+              "etiket": "BANKO",
+              "yorum": "Son form ve pist uyumu güçlü."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
