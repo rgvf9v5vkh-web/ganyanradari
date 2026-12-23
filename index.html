@@ -211,6 +211,10 @@ document.getElementById("unlockBtn").onclick = function (e) {
   }
 };
     hipSelect.onchange = render;
+    window.onerror = (msg, src, line) => {
+  const el = document.getElementById("metaInfo");
+  if (el) el.textContent = `JS Hatası (${line}): ${msg}`;
+};
     yukle();
   </script>
 </body>
