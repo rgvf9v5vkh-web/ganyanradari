@@ -105,6 +105,16 @@ body {
   font-size: 13px;
   text-align: center;
 }
+    .agf-nowrap { white-space: nowrap; }
+.vip-inline-btn {
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0 2px;
+}
 </style>
 </head>
 <body>
@@ -112,22 +122,36 @@ body {
     <div class="brand">GanyanRadarı</div>
     <div class="controls">
       <select id="hipodromSelect"></select>
-      <input id="vipInput" type="password" placeholder="VIP2026" style="width:110px;" />
-      <button id="vipToggleBtn" class="vip-btn" type="button">VIP Aktif Et</button>
-      <button id="vipLogoutBtn" class="ghost-btn" type="button" style="display:none;">Çıkış</button>
+        <button id="vipBuyBtn" class="vip-btn" type="button">VIP Al</button>
+  <button id="vipLoginBtn" class="ghost-btn" type="button">Giriş Yap</button>
     </div>
   </div>
   <div id="meta" class="meta">Yükleniyor...</div>
   <div id="kosular"></div>
 
   <script>
-    const VIP_CODE = "VIP2026";
-    const VIP_KEY = "ganyan_vip_session";
-    let bultenData = null;
+    const VIP_CHECKOUT_URL = "https://example.com/vip-odeme";
+const VIP_API_ME_URL = "";
+let isVipActive = false;
+let bultenData = null;
 
-    function isVip() {
-      return localStorage.getItem(VIP_KEY) === "1";
-    }
+function openVipCheckout() {
+  window.open(VIP_CHECKOUT_URL, "_blank", "noopener,noreferrer");
+}
+
+async function checkVipStatus() {
+  if (!VIP_API_ME_URL) return false;
+  try {
+    const res = await fetch(VIP_API_ME_URL, { credentials: "include" });
+    if (!res.ok) return false;
+    const data = await res.json();
+    isVipActive = Boolean(data.isVip);
+    return isVipActive;
+  } catch {
+    return false;
+  }
+}
+
 
     function formatOran(oran) {
       const n = Number(oran);
@@ -168,9 +192,9 @@ body {
     }
 
     function renderTahminHTML(kosu, index) {
-  const unlocked = isVip() || index < 3;
+  const unlocked = isVipActive || index < 3;
   if (!unlocked) {
-    return `<div class="kilit-box">Tahmin kilidi: Bu koşunun otomatik Banko / Plase / Sürpriz analizi için <strong>VIP2026</strong> girin.</div>`;
+    return `<div class="kilit-box">Tahmin kilitli — <button type="button" class="vip-inline-btn" onclick="openVipCheckout()">VIP Üyelik</button></div>`;
   }
 
   const { banko, plaseler, surpriz } = getOtoTahmin(kosu);
@@ -180,8 +204,8 @@ body {
     const oranStr = formatOran(at.oran);
     const agfStr = `%${at.agf ?? 0}`;
     return oranStr !== "-"
-      ? `${at.no}. ${at.ad} (${oranStr} · AGF ${agfStr})`
-      : `${at.no}. ${at.ad} (AGF ${agfStr})`;
+            ? `${at.no}. ${at.ad} (${oranStr} · <span class="agf-nowrap">AGF ${agfStr}</span>)`
+        : `${at.no}. ${at.ad} <span class="agf-nowrap">(AGF ${agfStr})</span>`;  
   };
 
   const plaseMetin = plaseler.length ? plaseler.map(fmtEtiket).join(", ") : "-";
