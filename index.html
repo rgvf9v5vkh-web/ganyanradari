@@ -271,23 +271,6 @@ async function checkVipStatus() {
       const updateView = () => renderHipodrom(hipodromlar[Number(select.value) || 0]);
       select.addEventListener("change", updateView);
 
-      document.getElementById("vipToggleBtn").addEventListener("click", () => {
-        const val = document.getElementById("vipInput").value.trim().toUpperCase();
-        if (val === VIP_CODE || isVip()) {
-          localStorage.setItem(VIP_KEY, "1");
-          syncVipUI();
-          updateView();
-        } else {
-          alert("Kod hatalı. VIP2026 deneyin.");
-        }
-      });
-
-      document.getElementById("vipLogoutBtn").addEventListener("click", () => {
-        localStorage.removeItem(VIP_KEY);
-        document.getElementById("vipInput").value = "";
-        syncVipUI();
-        updateView();
-      });
 
       updateView();
     }
