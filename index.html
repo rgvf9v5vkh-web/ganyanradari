@@ -136,14 +136,12 @@
         bulten = await res.json();
         metaInfo.textContent = `Tarih: ${bulten.tarih || "-"} · Güncelleme: ${bulten.guncelleme || "-"}`;
         hipSelect.innerHTML = (bulten.hipodromlar || [])
-          .map((h, i) => `<option value="${i}">${h.ad}</option>`).join("");
-                hipSelect.innerHTML = (bulten.hipodromlar || [])
-          .map((h, i) => `<option value="${i}">${h.ad}</option>`).join("");
+          .map((h, i) => `<option value="${i}">${h.ad}</option>`).
         const openBtn = document.getElementById("openVipBtn");
         if (openBtn && vipAcik) openBtn.textContent = "VIP Aktif";
         document.title = vipAcik ? "VIP Aktif — GanyanRadarı" : "GanyanRadarı";
         render();
-        render();
+        
       } catch (e) {
         metaInfo.textContent = "bulten.json henüz oluşmadı. Actions üzerinden ilk güncellemeyi çalıştır.";
       }
