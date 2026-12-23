@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GanyanRadarı</title>
+  <style>
+    :root {
+      --bg: #0b0e17;
+      --card: #131826;
+      --text: #eef2ff;
+      --muted: #9aa4bf;
+      --accent: #f5b942;
+      --border: #242c42;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 16px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .brand { font-size: 20px; font-weight: 700; }
+    .badge {
+      font-size: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: #1b2236;
+      border: 1px solid var(--border);
+      color: var(--accent);
+      white-space: nowrap;
+    }
+    .controls {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    select, button, input {
+      font: inherit;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      background: var(--card);
+      color: var(--text);
+    }
+    button.primary {
+      background: var(--accent);
+      color: #111;
+      border-color: var(--accent);
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 13px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 14px;
+    }
+    .race {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+    .race-title { font-weight: 700; margin-bottom: 8px; }
+    .horse {
+      padding: 6px 0;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      font-size: 14px;
+    }
+    .locked {
+      opacity: 0.65;
+      border-style: dashed;
+    }
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.7);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      width: 100%;
+      max-width: 380px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .modal-actions {
+      display: flex;
+      gap: 8px;
+      justify-content: flex-end;
+      margin-top: 12px;
+    }
+    footer {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">GanyanRadarı</div>
+    <div class="badge" id="vipBadge">İlk 3 Koşu Ücretsiz</div>
+  </header>
+
+  <div class="controls">
+    <select id="hipSelect"></select>
+    <button class="primary" id="openVipBtn" type="button">VIP Giriş</button>
+  </div>
+
+  <div class="meta" id="metaInfo">Bülten yükleniyor...</div>
+  <div id="racesContainer"></div>
+
+  <div class="modal-backdrop" id="vipModal">
+    <div class="modal">
+      <h3 style="margin:0 0 8px;">VIP Kod Girişi</h3>
+      <p style="margin:0 0 12px;color:var(--muted);font-size:13px;">Test kodu: <strong>VIP2026</strong></p>
+      <input id="codeInput" type="text" placeholder="Kodu girin" style="width:100%;" />
+      <div class="modal-actions">
+        <button id="closeVipBtn" type="button">Kapat</button>
+        <button class="primary" id="unlockBtn" type="button">Aktifleştir</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    Bilgilendirme ve istatistik amaçlıdır; bahis oynatmaz, kesin kazanç veya yatırım tavsiyesi vermez.
+  </footer>
+
+  <script>
+    const STORAGE_KEY = "ganyanradari_vip";
+    let vipAcik = localStorage.getItem(STORAGE_KEY) === "1";
+    let bulten = null;
+
+    const metaInfo = document.getElementById("metaInfo");
+    const hipSelect = document.getElementById("hipSelect");
+    const racesContainer = document.getElementById("racesContainer");
+    const vipModal = document.getElementById("vipModal");
+    const openVipBtn = document.getElementById("openVipBtn");
+    const vipBadge = document.getElementById("vipBadge");
+
+    function senkronizeVipUI() {
+      if (openVipBtn) openVipBtn.textContent = vipAcik ? "VIP Aktif" : "VIP Giriş";
+      if (vipBadge) vipBadge.textContent = vipAcik ? "VIP Aktif" : "İlk 3 Koşu Ücretsiz";
+      document.title = vipAcik ? "VIP Aktif — GanyanRadarı" : "GanyanRadarı";
+    }
+
+    function render() {
+      senkronizeVipUI();
+      if (!bulten || !Array.isArray(bulten.hipodromlar) || !bulten.hipodromlar.length) {
+        return;
+      }
+      const hip = bulten.hipodromlar[Number(hipSelect.value || 0)] || bulten.hipodromlar[0];
+      if (!hip || !Array.isArray(hip.kosular)) return;
+
+      racesContainer.innerHTML = hip.kosular.map((k, idx) => {
+        const kilitli = idx >= 3 && !vipAcik;
+        const atlarHtml = (k.atlar || []).map((a) =>
+          `<div class="horse">${a.no || "-"}. ${a.ad || "-"} <span style="color:var(--muted);">(${a.oran || "-"})</span></div>`
+        ).join("");
+
+        return `
+          <div class="race ${kilitli ? "locked" : ""}">
+            <div class="race-title">${k.ad || `${idx + 1}. Koşu`} ${kilitli ? "🔒 VIP" : ""}</div>
+            ${kilitli ? `<div style="color:var(--muted);font-size:13px;">Bu koşuyu görmek için VIP2026 girin.</div>` : atlarHtml}
+          </div>
+        `;
+      }).join("");
+    }
+
+    async function yukle() {
+      senkronizeVipUI();
+      try {
+        const res = await fetch("./bulten.json?t=" + Date.now(), { cache: "no-store" });
+        if (!res.ok) throw new Error("bulten.json bulunamadı (HTTP " + res.status + ")");
+        bulten = await res.json();
+        metaInfo.textContent = `Tarih: ${bulten.tarih || "-"} · Güncelleme: ${bulten.guncelleme || "-"}`;
+        hipSelect.innerHTML = (bulten.hipodromlar || [])
+          .map((h, i) => `<option value="${i}">${h.ad}</option>`)
+          .join("");
+        render();
+      } catch (e) {
+        metaInfo.textContent = "bulten.json yüklenemedi: " + (e && e.message ? e.message : e);
+      }
+    }
+
+    window.onerror = (msg, src, line) => {
+      if (metaInfo) metaInfo.textContent = `JS Hatası (${line}): ${msg}`;
+    };
+
+    openVipBtn.onclick = () => {
+      document.getElementById("codeInput").value = "";
+      vipModal.classList.add("open");
+    };
+    document.getElementById("closeVipBtn").onclick = () => vipModal.classList.remove("open");
+
+    document.getElementById("unlockBtn").onclick = (e) => {
+      if (e) e.preventDefault();
+      const girilen = (document.getElementById("codeInput").value || "").trim();
+      if (girilen === "VIP2026") {
+        vipAcik = true;
+        localStorage.setItem(STORAGE_KEY, "1");
+        vipModal.classList.remove("open");
+        render();
+      } else {
+        alert("Kod hatalı. Test kodu: VIP2026");
+      }
+    };
+
+    hipSelect.onchange = render;
+    yukle();
+  </script>
+</body>
+</html>
