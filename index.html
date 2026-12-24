@@ -734,46 +734,36 @@ document.getElementById("vipBuyBtn")?.addEventListener("click", () => {
   window.selectedVipDays = Number(window.selectedVipDays || 7);
 
   function applyPlanSelection(days) {
-    const valid = [1, 7, 30].includes(Number(days)) ? Number(days) : 7;
-    window.selectedVipDays = valid;
+    document.addEventListener("pointerdown", (e) => {
+  const modal = document.getElementById("vipPlanModal");
+  if (!modal || modal.hidden) return;
 
-    modal.querySelectorAll(".gr-plan").forEach((btn) => {
-      const active = Number(btn.dataset.days) === valid;
-      btn.setAttribute("aria-pressed", String(active));
-      btn.classList.toggle("is-active", active);
-      btn.style.borderColor = active ? "#d4af37" : "";
-      btn.style.boxShadow = active ? "0 0 0 1px #d4af37" : "";
+  const planBtn = e.target.closest("#vipPlanModal .gr-plan");
+  if (planBtn) {
+    const days = Number(planBtn.dataset.days || 7);
+    window.selectedVipDays = days;
+    modal.querySelectorAll(".gr-plan").forEach((b) => {
+      const aktif = b === planBtn;
+      b.setAttribute("aria-pressed", aktif ? "true" : "false");
+      b.classList.toggle("active", aktif);
+      b.classList.toggle("selected", aktif);
+      b.classList.toggle("is-active", aktif);
+      b.style.setProperty("border-color", aktif ? "#d4af37" : "", "important");
+      b.style.setProperty("outline", aktif ? "2px solid #d4af37" : "", "important");
     });
+    return;
   }
 
-  modal.addEventListener(
-    "pointerdown",
-    (e) => {
-      const planBtn = e.target.closest(".gr-plan");
-      if (planBtn && modal.contains(planBtn)) {
-        e.preventDefault();
-        e.stopImmediatePropagation();
-        applyPlanSelection(planBtn.dataset.days);
-        return;
-      }
-
-      const btn = e.target.closest("#confirmVipPlanBtn");
-      if (btn) {
-        e.preventDefault();
-        e.stopImmediatePropagation();
-        const days = Number(window.selectedVipDays || 7);
-        if (typeof window.startVipCheckout === "function") {
-          window.startVipCheckout(days);
-        } else {
-          alert(`${days} Günlük VIP paket seçildi.`);
-        }
-      }
-    },
-    true
-  );
-
-  applyPlanSelection(window.selectedVipDays);
-})();
+  const confirmBtn = e.target.closest("#confirmVipPlanBtn");
+  if (confirmBtn) {
+    const days = Number(window.selectedVipDays || 7);
+    if (typeof window.startVipCheckout === "function") {
+      window.startVipCheckout(days);
+    } else {
+      alert(days + " Günlük VIP paket seçildi.");
+    }
+  }
+}, true);
   </script>
 <div id="authModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:9999;align-items:center;justify-content:center;padding:16px;">
   <div style="width:100%;max-width:380px;background:#141821;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:20px;color:#f3f4f6;">
