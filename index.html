@@ -115,6 +115,15 @@ body {
   cursor: pointer;
   padding: 0 2px;
 }
+    .uzman-box {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.03);
+  border-left: 3px solid var(--accent);
+  font-size: 13px;
+  color: var(--text);
+}
 </style>
 </head>
 <body>
@@ -275,6 +284,7 @@ document.getElementById("vipLoginBtn")?.addEventListener("click", () => {
             </div>
             ${atSatirlari}
             ${renderTahminHTML(kosu, idx)}
+            ${kosu.uzmanYorumu ? `<div class="uzman-box"><strong>Uzman Yorumu:</strong> ${kosu.uzmanYorumu}</div>` : ""}
           </div>
         `;
       }).join("");
