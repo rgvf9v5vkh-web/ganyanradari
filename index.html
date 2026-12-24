@@ -284,8 +284,7 @@ document.getElementById("vipLoginBtn")?.addEventListener("click", () => {
             </div>
             ${atSatirlari}
             ${renderTahminHTML(kosu, idx)}
-            ${kosu.uzmanYorumu && (!kosu.vipKilitli || (typeof isVip === "function" ? isVip() : Boolean(window.VIP_ACTIVE || localStorage.getItem("vip") === "1" || localStorage.getItem("ganyan_vip") === "true"))) ? `<div class="uzman-box"><strong>Uzman Yorumu:</strong> ${kosu.uzmanYorumu}</div>` : ""}
-          </div>
+            ${kosu.uzmanYorumu && (isVipActive || idx < 3) ? `<div class="uzman-box"><strong>Uzman Yorumu:</strong> ${kosu.uzmanYorumu}</div>` : ""}
         `;
       }).join("");
     }
