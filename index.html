@@ -141,7 +141,7 @@ body {
   <script>
     const VIP_CHECKOUT_URL = "https://example.com/vip-odeme";
 const VIP_API_ME_URL = "";
-let isVipActive = false;
+let isVipActive = localStorage.getItem("vip_active") === "1";
 let bultenData = null;
 
 function openVipCheckout() {
