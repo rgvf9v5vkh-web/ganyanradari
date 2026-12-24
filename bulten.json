@@ -1,453 +1,60 @@
 {
-  "tarih": "23.12.2026",
-  "guncelleme": "21:13",
+  "tarih": "24.12.2026",
+  "guncelleme": "09:48",
   "hipodromlar": [
     {
-      "ad": "San Isidro Arjantin (YD 8)",
+      "ad": "İstanbul (Veliefendi)",
       "kosular": [
         {
           "no": 1,
-          "ad": "1. Koşu",
-          "saat": "22:00",
-          "mesafe": "1200 Kum",
+          "saat": "14:30",
+          "mesafe": "1400 Sentetik",
           "atlar": [
-            { "no": "1", "ad": "QUINTERO", "oran": "999.99", "jokey": "M.A.LA PALMA", "form": "66534", "agf": 17 },
-            { "no": "2", "ad": "ENEIZARRA (ARG)", "oran": "999.99", "jokey": "L.M.CARABAJAL", "form": "121673", "agf": 22 },
-            { "no": "3", "ad": "BLACK BOSS (ARG)", "oran": "999.99", "jokey": "L.M.RECUERO", "form": "311967", "agf": 1 },
-            { "no": "4", "ad": "DON MASTER (ARG)", "oran": "999.99", "jokey": "R.A.ORTIZ", "form": "778655", "agf": 1 },
-            { "no": "5", "ad": "DEXTERETY (ARG) (Koşmaz)", "oran": "-", "jokey": "J.M.ORTIZ", "form": "032116", "agf": 2 },
-            { "no": "6", "ad": "TIMOTEO IN SPRING (ARG)", "oran": "1.05", "jokey": "R.E.SALAZAR", "form": "101235", "agf": 24 },
-            { "no": "7", "ad": "LOMACHENKO (ARG)", "oran": "999.99", "jokey": "L.V.COLASSO", "form": "190523", "agf": 33 }
-          ]
-        },
-        {
-          "no": 2,
-          "ad": "2. Koşu",
-          "saat": "22:30",
-          "mesafe": "1200 Kum",
-          "atlar": [
-            { "no": "1", "ad": "TIENE TALENTO (ARG)", "oran": "3.00", "jokey": "E.G.O.TORRES", "form": "606174", "agf": 15 },
-            { "no": "2", "ad": "RAUIN (ARG) (Koşmaz)", "oran": "-", "jokey": "M.A.LA PALMA", "form": "766507", "agf": 0 },
-            { "no": "3", "ad": "CARBRAVO (ARG)", "oran": "9.10", "jokey": "L.I.CHAVEZ", "form": "934627", "agf": 10 },
-            { "no": "4", "ad": "MISS BOMBUCHA (ARG)", "oran": "999.99", "jokey": "C.L.CUELLAR", "form": "630060", "agf": 5 },
-            { "no": "5", "ad": "KOTOR (ARG)", "oran": "4.55", "jokey": "L.F.VAI", "form": "303447", "agf": 4 },
-            { "no": "6", "ad": "VIDA MAGICA (ARG) (Koşmaz)", "oran": "-", "jokey": "L.M.RECUERO", "form": "316609", "agf": 0 },
-            { "no": "7", "ad": "SUR Y VIENTO (ARG)", "oran": "3.00", "jokey": "R.V.DEL VALLE", "form": "566663", "agf": 14 },
-            { "no": "8", "ad": "NEGRO NINJA (ARG)", "oran": "4.55", "jokey": "R.D.TARRAGONA", "form": "666668", "agf": 5 },
-            { "no": "9", "ad": "TIO CHARO", "oran": "9.10", "jokey": "L.M.ARMONA", "form": "466203", "agf": 15 },
-            { "no": "10", "ad": "TIO LARGUIRUCHO (ARG) (Koşmaz)", "oran": "-", "jokey": "W.A.T.MALDONADO", "form": "960900", "agf": 0 },
-            { "no": "11", "ad": "CACIQUE SPRING (ARG)", "oran": "9.10", "jokey": "E.F.SINIANI", "form": "232615", "agf": 12 },
-            { "no": "12", "ad": "TULIO (ARG) (Koşmaz)", "oran": "-", "jokey": "L.M.CARABAJAL", "form": "653212", "agf": 0 }
-          ]
-        },
-        {
-          "no": 3,
-          "ad": "3. Koşu",
-          "saat": "23:00",
-          "mesafe": "1600 Kum",
-          "atlar": [
-            { "no": "1", "ad": "XA (BRZ)", "oran": "999.99", "jokey": "R.D.TARRAGONA", "form": "566890", "agf": 1 },
-            { "no": "2", "ad": "SUSPICAZ DARK (ARG)", "oran": "999.99", "jokey": "F.J.LAVIGNA", "form": "525405", "agf": 4 },
-            { "no": "3", "ad": "FUEGO Y ALMA (ARG)", "oran": "999.99", "jokey": "M.I.FLEITAS", "form": "756509", "agf": 0 },
-            { "no": "4", "ad": "SEXY SIXTIES (ARG)", "oran": "999.99", "jokey": "R.R.BARRUECO", "form": "766059", "agf": 3 },
-            { "no": "5", "ad": "GANDALF JOY (ARG)", "oran": "999.99", "jokey": "H.E.DYKE", "form": "239562", "agf": 2 },
-            { "no": "6", "ad": "XABI (BRZ)", "oran": "999.99", "jokey": "W.A.T.MALDONADO", "form": "78003", "agf": 4 },
-            { "no": "7", "ad": "TERUEL (ARG)", "oran": "999.99", "jokey": "M.J.VALLE", "form": "2", "agf": 80 }
-          ]
-        },
-        {
-          "no": 4,
-          "ad": "4. Koşu",
-          "saat": "23:30",
-          "mesafe": "1400 Kum",
-          "atlar": [
-            { "no": "1", "ad": "SATIRA GAUCHA (ARG)", "oran": "999.99", "jokey": "I.MONASTEROLO", "form": "441511", "agf": 33 },
-            { "no": "2", "ad": "LOVE SOUND (ARG)", "oran": "999.99", "jokey": "M.H.MACHADO", "form": "661239", "agf": 16 },
-            { "no": "3", "ad": "CATYS QUEEN (ARG)", "oran": "999.99", "jokey": "J.P.PAOLONI", "form": "276264", "agf": 13 },
-            { "no": "4", "ad": "JORDANS LOVE (ARG)", "oran": "999.99", "jokey": "W.PEREYRA", "form": "343113", "agf": 16 },
-            { "no": "5", "ad": "ESPERANZA ETERNA (ARG)", "oran": "999.99", "jokey": "M.J.VALLE", "form": "664821", "agf": 9 },
-            { "no": "6", "ad": "SER LADY LEGS (ARG)", "oran": "999.99", "jokey": "M.A.LA PALMA", "form": "117217", "agf": 11 }
-          ]
-        },
-        {
-          "no": 5,
-          "ad": "5. Koşu",
-          "saat": "00:00",
-          "mesafe": "1300 Çim",
-          "atlar": [
-            { "no": "1", "ad": "NASCIANO (ARG)", "oran": "10.50", "jokey": "M.E.SCHNEIDER", "form": "896094", "agf": 8 },
-            { "no": "2", "ad": "MADRIGALES (ARG)", "oran": "999.99", "jokey": "L.F.VAI", "form": "6", "agf": 5 },
-            { "no": "3", "ad": "CABALLERO ALAZAN (ARG)", "oran": "10.50", "jokey": "M.A.LA PALMA", "form": "765", "agf": 10 },
-            { "no": "4", "ad": "DANCING PETRONILO (ARG)", "oran": "999.99", "jokey": "W.A.T.MALDONADO", "form": "0089", "agf": 13 },
-            { "no": "5", "ad": "CAPITANI (ARG)", "oran": "999.99", "jokey": "L.N.ACUNA", "form": "90", "agf": 10 },
-            { "no": "6", "ad": "SIEMPRE OCUPADO (ARG)", "oran": "999.99", "jokey": "J.P.PAOLONI", "form": "06", "agf": 12 },
-            { "no": "7", "ad": "MESSIENTO BIEN (ARG)", "oran": "999.99", "jokey": "R.M.ASENTO", "form": "059069", "agf": 7 },
-            { "no": "8", "ad": "DISTINGUIDO DEJU (ARG)", "oran": "999.99", "jokey": "T.D.BAEZ", "form": "343", "agf": 15 },
-            { "no": "9", "ad": "OPTIMUS MAX (ARG)", "oran": "999.99", "jokey": "L.M.RECUERO", "form": "007", "agf": 14 },
-            { "no": "10", "ad": "POBRE PAPI (ARG)", "oran": "999.99", "jokey": "T.E.L.FRUTOS", "form": "367", "agf": 11 },
-            { "no": "11", "ad": "ACIREALE (ARG)", "oran": "10.50", "jokey": "R.A.AGUIRRE", "form": "249524", "agf": 23 },
-            { "no": "12", "ad": "PULMAN FIL (ARG)", "oran": "10.50", "jokey": "L.F.GONZALEZ", "form": "0", "agf": 4 },
-            { "no": "13", "ad": "BUDDY BENIGNO (ARG)", "oran": "999.99", "jokey": "L.V.COLASSO", "form": "7", "agf": 4 },
-            { "no": "14", "ad": "ARTEMONE (ARG)", "oran": "999.99", "jokey": "S.R.E.BARRIONUEVO", "form": "58540", "agf": 4 },
-            { "no": "15", "ad": "LENOVO IS BACK (ARG)", "oran": "1.05", "jokey": "I.MONASTEROLO", "form": "906602", "agf": 18 }
-          ]
-        },
-        {
-          "no": 6,
-          "ad": "6. Koşu",
-          "saat": "00:30",
-          "mesafe": "1400 Kum",
-          "atlar": [
-            { "no": "1", "ad": "SAVILE THUNDER (ARG)", "oran": "2.60", "jokey": "G.A.SEDIARI", "form": "364874", "agf": 4 },
-            { "no": "2", "ad": "MINA SALVAJE (ARG) (Koşmaz)", "oran": "-", "jokey": "C.R.VILCHE", "form": "147", "agf": 0 },
-            { "no": "3", "ad": "CHISMOSA GREY (ARG)", "oran": "999.99", "jokey": "L.F.VAI", "form": "7090", "agf": 4 },
-            { "no": "4", "ad": "FLORCITA ESCONDIDA (ARG)", "oran": "999.99", "jokey": "F.O.PINTOS", "form": "780007", "agf": 0 },
-            { "no": "5", "ad": "DECIME MARUCA (ARG)", "oran": "2.60", "jokey": "M.E.FERNANDEZ", "form": "462453", "agf": 3 },
-            { "no": "6", "ad": "SUGGESTIVE BEAM (ARG)", "oran": "2.60", "jokey": "J.D.J.ESPINOZA", "form": "946322", "agf": 55 },
-            { "no": "7", "ad": "PUERTO ESMERALDA (ARG)", "oran": "2.60", "jokey": "M.J.VALLE", "form": "53", "agf": 30 },
-            { "no": "8", "ad": "MILL BEACH (ARG)", "oran": "999.99", "jokey": "R.A.AGUIRRE", "form": "097896", "agf": 7 },
-            { "no": "9", "ad": "SIRINIANA (ARG)", "oran": "999.99", "jokey": "E.F.SINIANI", "form": "440505", "agf": 5 }
-          ]
-        },
-        {
-          "no": 7,
-          "ad": "7. Koşu",
-          "saat": "01:00",
-          "mesafe": "1200 Kum",
-          "atlar": [
-            { "no": "1", "ad": "SENOR LAKE (ARG)", "oran": "999.99", "jokey": "C.E.VELAZQUEZ", "form": "534815", "agf": 5 },
-            { "no": "2", "ad": "FARALE (ARG)", "oran": "999.99", "jokey": "J.P.PAOLONI", "form": "470351", "agf": 5 },
-            { "no": "3", "ad": "CLICQUOT RICH (ARG)", "oran": "999.99", "jokey": "W.R.MOREYRA", "form": "8131", "agf": 2 },
-            { "no": "4", "ad": "ESTELA DE MAR (ARG)", "oran": "999.99", "jokey": "M.J.VALLE", "form": "664514", "agf": 3 },
-            { "no": "5", "ad": "ESTABLISHMENT (ARG)", "oran": "999.99", "jokey": "W.PEREYRA", "form": "10441", "agf": 1 },
-            { "no": "6", "ad": "THINK NICE (ARG)", "oran": "999.99", "jokey": "L.M.ARMONA", "form": "819613", "agf": 4 },
-            { "no": "7", "ad": "LLANERO RYE (ARG)", "oran": "999.99", "jokey": "E.G.GUTIERREZ", "form": "421157", "agf": 7 }
-          ]
-        },
-        {
-          "no": 8,
-          "ad": "8. Koşu",
-          "saat": "01:30",
-          "mesafe": "1600 Kum",
-          "atlar": [
-            { "no": "1", "ad": "LA JURADORA (ARG)", "oran": "999.99", "jokey": "J.L.PERALTA", "form": "8260", "agf": 5 },
-            { "no": "2", "ad": "HI BLONDE (ARG)", "oran": "999.99", "jokey": "M.J.VALLE", "form": "008", "agf": 1 },
-            { "no": "3", "ad": "BLAZE FIZZ (ARG)", "oran": "7.70", "jokey": "T.E.MIRANDA", "form": "0", "agf": 6 },
-            { "no": "4", "ad": "EYE CATCHING (ARG)", "oran": "999.99", "jokey": "M.E.SCHNEIDER", "form": "0", "agf": 12 },
-            { "no": "5", "ad": "DINA HUASSI (ARG)", "oran": "999.99", "jokey": "R.A.ORTIZ", "form": "589708", "agf": 10 },
-            { "no": "6", "ad": "SA FONT (ARG)", "oran": "7.70", "jokey": "L.N.ACUNA", "form": "455332", "agf": 1 },
-            { "no": "7", "ad": "INNOCENT LADY (ARG)", "oran": "7.70", "jokey": "E.G.O.TORRES", "form": "450623", "agf": 2 },
-            { "no": "8", "ad": "FUNNY SISTER (ARG)", "oran": "1.50", "jokey": "O.A.ALDERETE", "form": "54889", "agf": 11 },
-            { "no": "9", "ad": "LIMA LEGS (ARG)", "oran": "7.70", "jokey": "L.M.CARABAJAL", "form": "252547", "agf": 4 },
-            { "no": "10", "ad": "MAGICA PRESS (ARG)", "oran": "999.99", "jokey": "S.GIL", "form": "00688", "agf": 5 },
-            { "no": "11", "ad": "ALMA MISIONERA (ARG)", "oran": "7.70", "jokey": "M.E.FERNANDEZ", "form": "965563", "agf": 7 },
-            { "no": "12", "ad": "ROSE FEMME (ARG)", "oran": "7.70", "jokey": "L.C.GOMEZ", "form": "345443", "agf": 3 }
-          ]
-        }
-      ]
-    },
-    {
-      "ad": "Delta Downs ABD (YD 9)",
-      "kosular": [
-        {
-          "no": 1,
-          "ad": "1. Koşu",
-          "saat": "22:43",
-          "mesafe": "1300 Kum",
-          "atlar": [
-            { "no": "1", "ad": "MR BRAD'S COWBOY (USA)", "oran": "999.99", "jokey": "C.LOZADA", "form": "621717", "agf": 4 },
-            { "no": "2", "ad": "C F SPUNIE STYLE (USA)", "oran": "999.99", "jokey": "A.BIRZER", "form": "006317", "agf": 2 },
-            { "no": "3", "ad": "ZESTINY (USA)", "oran": "999.99", "jokey": "T.POMPELL", "form": "996066", "agf": 7 },
-            { "no": "4", "ad": "ROBBIESTORMANGEL (USA)", "oran": "999.99", "jokey": "H.HERNANDEZ", "form": "125375", "agf": 1 },
-            { "no": "5", "ad": "QUIKONTHETRIGGER (USA)", "oran": "999.99", "jokey": "E.J.BARRERA", "form": "663311", "agf": 2 },
-            { "no": "6", "ad": "CAJUN CYCLONE (USA)", "oran": "999.99", "jokey": "J.P.VARGAS", "form": "655638", "agf": 5 },
-            { "no": "7", "ad": "ALLER VITE (USA)", "oran": "999.99", "jokey": "C.E.DEL", "form": "418856", "agf": 5 }
-          ]
-        },
-        {
-          "no": 2,
-          "ad": "2. Koşu",
-          "saat": "23:11",
-          "mesafe": "1000 Kum",
-          "atlar": [
-            { "no": "1", "ad": "ITTY BITTY KITTY (USA)", "oran": "3.50", "jokey": "J.P.VARGAS", "form": "025", "agf": 3 },
-            { "no": "2", "ad": "BOSSIER CITY RUN (USA)", "oran": "999.99", "jokey": "E.SANTIAGO", "form": "0", "agf": 7 },
-            { "no": "3", "ad": "IRON CUTTER (USA)", "oran": "3.50", "jokey": "C.FUSILIER", "form": "52", "agf": 1 },
-            { "no": "4", "ad": "PREMO'S HINT (USA)", "oran": "999.99", "jokey": "J.RAMIREZ", "form": "25", "agf": 5 },
-            { "no": "5", "ad": "BANDIT'S ESCAPE (USA)", "oran": "3.50", "jokey": "C.PEREZ", "form": "04524", "agf": 2 },
-            { "no": "6", "ad": "FACTOR THE CHARLIE (USA) (Eküri: 8)", "oran": "3.50", "jokey": "C.E.DEL", "form": "2", "agf": 4 },
-            { "no": "7", "ad": "LACEY'S ACE (USA)", "oran": "3.50", "jokey": "K.ARANA", "form": "46", "agf": 5 },
-            { "no": "8", "ad": "PERFECT TEMPO (USA) (Eküri: 6)", "oran": "3.50", "jokey": "C.F.DEL", "form": "222194", "agf": 4 }
-          ]
-        },
-        {
-          "no": 3,
-          "ad": "3. Koşu",
-          "saat": "23:39",
-          "mesafe": "1400 Kum",
-          "atlar": [
-            { "no": "1", "ad": "MARINA'S GOLD (USA)", "oran": "999.99", "jokey": "C.E.DEL", "form": "112725", "agf": 3 },
-            { "no": "2", "ad": "D'BUSKER (USA)", "oran": "999.99", "jokey": "H.HERNANDEZ", "form": "223213", "agf": 1 },
-            { "no": "3", "ad": "KARA FLASH (USA)", "oran": "999.99", "jokey": "J.A.HERNANDEZ", "form": "431312", "agf": 2 },
-            { "no": "4", "ad": "WORLD OF HURT (USA)", "oran": "999.99", "jokey": "T.LEDET", "form": "512576", "agf": 5 },
-            { "no": "5", "ad": "LASSIE BEE (USA)", "oran": "999.99", "jokey": "J.RODRIGUEZ", "form": "311783", "agf": 4 },
-            { "no": "6", "ad": "MAGIC GLASS (USA)", "oran": "999.99", "jokey": "K.ROMAN", "form": "493636", "agf": 7 },
-            { "no": "7", "ad": "TAKEITTOTHEHOUSE (USA)", "oran": "999.99", "jokey": "B.SPANN", "form": "830968", "agf": 8 },
-            { "no": "8", "ad": "MOLTO VINO (USA)", "oran": "999.99", "jokey": "K.ARANA", "form": "642376", "agf": 8 }
-          ]
-        },
-        {
-          "no": 4,
-          "ad": "4. Koşu",
-          "saat": "00:07",
-          "mesafe": "1300 Kum",
-          "atlar": [
-            { "no": "1", "ad": "A BIT OF SASS (USA)", "oran": "999.99", "jokey": "C.F.DEL", "form": "14", "agf": 5 },
-            { "no": "2", "ad": "MEANER THAN MEAN (USA)", "oran": "999.99", "jokey": "T.LEDET", "form": "003056", "agf": 7 },
-            { "no": "3", "ad": "AWESUGARSUGAR (USA)", "oran": "999.99", "jokey": "C.E.DEL", "form": "564249", "agf": 5 },
-            { "no": "4", "ad": "MEDIATOR (USA)", "oran": "9.60", "jokey": "J.RAMIREZ", "form": "773395", "agf": 5 },
-            { "no": "5", "ad": "GLOBAL DAWN (USA)", "oran": "9.60", "jokey": "A.BIRZER", "form": "4846", "agf": 3 },
-            { "no": "6", "ad": "STORM SURGE (USA)", "oran": "1.05", "jokey": "P.RAMIREZ", "form": "007766", "agf": 4 },
-            { "no": "7", "ad": "NORTH LAKE KATE (USA)", "oran": "9.60", "jokey": "D.CARDOSO", "form": "626443", "agf": 1 },
-            { "no": "8", "ad": "HELLO FLASH (USA)", "oran": "999.99", "jokey": "J.INIRIO", "form": "550778", "agf": 9 },
-            { "no": "9", "ad": "LADY ELLA (USA)", "oran": "9.60", "jokey": "H.HERNANDEZ", "form": "74075", "agf": 2 }
-          ]
-        },
-        {
-          "no": 5,
-          "ad": "5. Koşu",
-          "saat": "00:35",
-          "mesafe": "1000 Kum",
-          "atlar": [
-            { "no": "1", "ad": "BRAHMS BOY (USA)", "oran": "3.50", "jokey": "J.A.HERNANDEZ", "form": "015304", "agf": 1 },
-            { "no": "2", "ad": "MAXIMUS FREEDOM (USA)", "oran": "999.99", "jokey": "T.POMPELL", "form": "666385", "agf": 9 },
-            { "no": "3", "ad": "RUNHAPPY D'ORO (USA)", "oran": "999.99", "jokey": "D.CARDOSO", "form": "463279", "agf": 8 },
-            { "no": "4", "ad": "SONOFASHIP (USA)", "oran": "999.99", "jokey": "K.ROMAN", "form": "126337", "agf": 4 },
-            { "no": "5", "ad": "SAND STREET (USA)", "oran": "3.50", "jokey": "C.F.DEL", "form": "741532", "agf": 2 },
-            { "no": "6", "ad": "BLACK CANDY (USA)", "oran": "3.50", "jokey": "H.HERNANDEZ", "form": "522324", "agf": 3 },
-            { "no": "7", "ad": "AMERICAN GUY (USA)", "oran": "3.50", "jokey": "J.N.MARIN", "form": "387833", "agf": 8 },
-            { "no": "8", "ad": "MUD ON MY BOOTS (USA)", "oran": "3.50", "jokey": "J.RODRIGUEZ", "form": "475363", "agf": 7 },
-            { "no": "9", "ad": "TRABR'S CREED (USA)", "oran": "999.99", "jokey": "K.ARANA", "form": "61-7785", "agf": 8 }
-          ]
-        },
-        {
-          "no": 6,
-          "ad": "6. Koşu",
-          "saat": "01:03",
-          "mesafe": "1600 Kum",
-          "atlar": [
-            { "no": "1", "ad": "WAY OF LOVE (USA)", "oran": "4.20", "jokey": "B.SPANN", "form": "974", "agf": 4 },
-            { "no": "2", "ad": "LA PICOSITA (USA)", "oran": "999.99", "jokey": "C.E.DEL", "form": "08-686", "agf": 9 },
-            { "no": "3", "ad": "C NOTE GIA (USA)", "oran": "4.20", "jokey": "C.PEREZ", "form": "542222", "agf": 1 },
-            { "no": "4", "ad": "LOUIE VEE (USA)", "oran": "999.99", "jokey": "C.F.DEL", "form": "0", "agf": 8 },
-            { "no": "5", "ad": "CINCY'S PLAYER (USA)", "oran": "4.20", "jokey": "K.ROMAN", "form": "663333", "agf": 2 },
-            { "no": "6", "ad": "CAT'S CUSTOM (USA)", "oran": "4.20", "jokey": "J.N.MARIN", "form": "437745", "agf": 5 },
-            { "no": "7", "ad": "MOMMA MIA (USA)", "oran": "4.20", "jokey": "C.R.ROSIER", "form": "243785", "agf": 8 },
-            { "no": "8", "ad": "WOODALL PASS (USA)", "oran": "4.20", "jokey": "J.A.HERNANDEZ", "form": "356065", "agf": 7 },
-            { "no": "9", "ad": "WHISKEY CHASIN (USA)", "oran": "999.99", "jokey": "E.J.BARRERA", "form": "54799", "agf": 5 }
-          ]
-        },
-        {
-          "no": 7,
-          "ad": "7. Koşu",
-          "saat": "01:31",
-          "mesafe": "1500 Kum",
-          "atlar": [
-            { "no": "1", "ad": "MO SKY (USA)", "oran": "11.20", "jokey": "K.ROMAN", "form": "226151", "agf": 4 },
-            { "no": "2", "ad": "SERIOUS ROCK (USA)", "oran": "11.20", "jokey": "C.FUSILIER", "form": "427511", "agf": 1 },
-            { "no": "3", "ad": "BECKY'SGOTTAHAVEIT (USA)", "oran": "4.45", "jokey": "A.BIRZER", "form": "431246", "agf": 6 },
-            { "no": "4", "ad": "SAVED BY GRACE (USA) (Eküri: 9)", "oran": "3.20", "jokey": "C.PEREZ", "form": "114771", "agf": 2 },
-            { "no": "5", "ad": "JOJO BEAN (USA)", "oran": "3.20", "jokey": "J.MELANCON", "form": "231232", "agf": 3 },
-            { "no": "6", "ad": "MAGNOLIA AVENUE (USA)", "oran": "4.45", "jokey": "T.POMPELL", "form": "301222", "agf": 7 },
-            { "no": "7", "ad": "LOLA AND ROSE (USA)", "oran": "999.99", "jokey": "J.RAMIREZ", "form": "555617", "agf": 9 },
-            { "no": "8", "ad": "DELLA DO (USA)", "oran": "11.20", "jokey": "H.HERNANDEZ", "form": "313221", "agf": 8 },
-            { "no": "9", "ad": "ISLAND GOLD (USA) (Eküri: 4)", "oran": "3.20", "jokey": "J.P.VARGAS", "form": "615653", "agf": 2 },
-            { "no": "10", "ad": "MOONIE PIE (USA)", "oran": "11.20", "jokey": "E.J.BARRERA", "form": "211145", "agf": 5 },
-            { "no": "11", "ad": "INAWINNER (USA)", "oran": "999.99", "jokey": "J.RODRIGUEZ", "form": "271852", "agf": 10 },
-            { "no": "12", "ad": "LIL CHILLY (USA)", "oran": "999.99", "jokey": "E.M.MURRAY", "form": "21-6512", "agf": 11 }
-          ]
-        },
-        {
-          "no": 8,
-          "ad": "8. Koşu",
-          "saat": "01:59",
-          "mesafe": "1600 Kum",
-          "atlar": [
-            { "no": "1", "ad": "LITTLE MISS JESS (USA)", "oran": "14.70", "jokey": "J.MELANCON", "form": "672", "agf": 2 },
-            { "no": "2", "ad": "LA CHICA DE ORO (USA) (Eküri: 12)", "oran": "14.70", "jokey": "C.LOZADA", "form": "55-3566", "agf": 4 },
-            { "no": "3", "ad": "RUN THE STREET (USA)", "oran": "14.70", "jokey": "B.SPANN", "form": "622546", "agf": 3 },
-            { "no": "4", "ad": "FLORA BOUND (USA)", "oran": "14.70", "jokey": "H.HERNANDEZ", "form": "563524", "agf": 1 },
-            { "no": "5", "ad": "RULER'S PRINCESS (USA)", "oran": "999.99", "jokey": "J.A.HERNANDEZ", "form": "759", "agf": 11 },
-            { "no": "6", "ad": "GET MY MONEY (USA)", "oran": "14.70", "jokey": "T.POMPELL", "form": "0", "agf": 5 },
-            { "no": "7", "ad": "INTO EVERYTHING (USA)", "oran": "999.99", "jokey": "J.RODRIGUEZ", "form": "00", "agf": 10 },
-            { "no": "8", "ad": "MIDNIGHT CIGARETTE (USA)", "oran": "999.99", "jokey": "J.N.MARIN", "form": "869597", "agf": 9 },
-            { "no": "9", "ad": "SAUCY DIEM (USA)", "oran": "14.70", "jokey": "J.RAMIREZ", "form": "67037", "agf": 8 },
-            { "no": "10", "ad": "MISS GENEVIEVE (USA)", "oran": "999.99", "jokey": "C.E.DEL", "form": "0", "agf": 6 },
-            { "no": "11", "ad": "SPOOKY GUITAR (USA)", "oran": "1.05", "jokey": "B.SPANN", "form": "979-90-161", "agf": 7 },
-            { "no": "12", "ad": "FULLY BLESSED (USA) (Eküri: 2)", "oran": "14.70", "jokey": "C.F.DEL", "form": "4-576-07", "agf": 4 }
-          ]
-        }
-      ]
-    },
-    {
-      "ad": "Turfway Park ABD (YD 10)",
-      "kosular": [
-        {
-          "no": 1,
-          "ad": "1. Koşu",
-          "saat": "01:55",
-          "mesafe": "1300 Sentetik",
-          "atlar": [
-            { "no": "1", "ad": "MORE SWEETS (USA)", "oran": "999.99", "jokey": "A.BURGOS", "form": "140320", "agf": 8 },
-            { "no": "2", "ad": "B D'S ANGEL (USA)", "oran": "999.99", "jokey": "J.E.D.A.P", "form": "634805", "agf": 10 },
-            { "no": "3", "ad": "TEARIN'UP MY HEART (USA)", "oran": "999.99", "jokey": "G.RODRIGUEZ", "form": "435733", "agf": 1 },
-            { "no": "4", "ad": "FIGURINE (USA)", "oran": "999.99", "jokey": "M.MURRILL", "form": "366716", "agf": 6 },
-            { "no": "5", "ad": "SILENT STRIKE (CAN)", "oran": "1.05", "jokey": "R.A.PRESCOTT", "form": "1-69235", "agf": 4 },
-            { "no": "6", "ad": "CLICK (USA)", "oran": "999.99", "jokey": "R.M.JR", "form": "360773", "agf": 5 },
-            { "no": "7", "ad": "EXTREME DREAM (USA)", "oran": "999.99", "jokey": "A.JIMENEZ", "form": "436938", "agf": 11 },
-            { "no": "8", "ad": "MIKELLE (USA)", "oran": "999.99", "jokey": "Y.O.JR", "form": "34-6720", "agf": 2 },
-            { "no": "9", "ad": "IMPRUDENT (USA)", "oran": "999.99", "jokey": "R.C.CORREA", "form": "423037", "agf": 7 },
-            { "no": "10", "ad": "G ROCKS (USA)", "oran": "999.99", "jokey": "F.D.L.CRUZ", "form": "674527", "agf": 3 },
-            { "no": "11", "ad": "MIKA'S WAY (USA)", "oran": "999.99", "jokey": "R.BLANCHE", "form": "65810", "agf": 12 },
-            { "no": "12", "ad": "DENISE SAYS NO (USA)", "oran": "999.99", "jokey": "G.CORRALES", "form": "327945", "agf": 9 }
-          ]
-        },
-        {
-          "no": 2,
-          "ad": "2. Koşu",
-          "saat": "02:25",
-          "mesafe": "1300 Sentetik",
-          "atlar": [
-            { "no": "1", "ad": "BOORAY (USA)", "oran": "21.70", "jokey": "V.R.CARRASCO", "form": "1312", "agf": 7 },
-            { "no": "2", "ad": "HEZATAPITFAST (USA)", "oran": "21.70", "jokey": "M.GARCIA", "form": "1", "agf": 1 },
-            { "no": "3", "ad": "LOOKISM (USA)", "oran": "999.99", "jokey": "O.BOCACHICA", "form": "257951", "agf": 7 },
-            { "no": "4", "ad": "MR. FETE (USA)", "oran": "8.65", "jokey": "A.BESCHIZZA", "form": "533116", "agf": 11 },
-            { "no": "5", "ad": "TIMBERTOP (USA)", "oran": "6.20", "jokey": "W.A.RODRIGUEZ", "form": "3641", "agf": 2 },
-            { "no": "6", "ad": "EZ PAL (USA)", "oran": "21.70", "jokey": "A.JIMENEZ", "form": "7153", "agf": 5 },
-            { "no": "7", "ad": "WHEN I GO (USA)", "oran": "999.99", "jokey": "F.D.L.CRUZ", "form": "43317", "agf": 9 },
-            { "no": "8", "ad": "UNCLE WITH MONEY (USA)", "oran": "999.99", "jokey": "G.CORRALES", "form": "330214", "agf": 12 },
-            { "no": "9", "ad": "RED SUN (USA)", "oran": "999.99", "jokey": "W.A.RODRIGUEZ", "form": "165226", "agf": 10 },
-            { "no": "10", "ad": "VERY GIFTED (USA)", "oran": "21.70", "jokey": "L.MACHADO", "form": "60", "agf": 4 },
-            { "no": "11", "ad": "MINED THAT GOLD (USA)", "oran": "21.70", "jokey": "G.RODRIGUEZ", "form": "7915", "agf": 6 },
-            { "no": "12", "ad": "SMART N CENTSIBLE (USA)", "oran": "8.65", "jokey": "A.BURGOS", "form": "0150", "agf": 14 },
-            { "no": "13", "ad": "EL GRAN RUCHACHA (USA)", "oran": "999.99", "jokey": "J.N.HERNANDEZ", "form": "6616", "agf": 8 },
-            { "no": "14", "ad": "SKEPTICISM (USA)", "oran": "1.40", "jokey": "Y.C.CORREA", "form": "78137", "agf": 13 }
-          ]
-        },
-        {
-          "no": 3,
-          "ad": "3. Koşu",
-          "saat": "02:55",
-          "mesafe": "1200 Sentetik",
-          "atlar": [
-            { "no": "1", "ad": "GREAT WHITE (USA)", "oran": "999.99", "jokey": "L.MACHADO", "form": "156632", "agf": 2 },
-            { "no": "2", "ad": "JET SWEEP JOE (USA)", "oran": "999.99", "jokey": "S.PAULY", "form": "774560", "agf": 1 },
-            { "no": "3", "ad": "MESCALERO (USA)", "oran": "999.99", "jokey": "J.ROSADO", "form": "77-6175", "agf": 4 },
-            { "no": "4", "ad": "ROCKET DRAGON (USA) (Eküri: 7)", "oran": "999.99", "jokey": "G.RODRIGUEZ", "form": "235222", "agf": 1 },
-            { "no": "5", "ad": "SCHWARZENEGGER (USA)", "oran": "1.05", "jokey": "W.A.RODRIGUEZ", "form": "15-7165", "agf": 3 },
-            { "no": "6", "ad": "BARKSDALE (USA)", "oran": "999.99", "jokey": "G.CORRALES", "form": "262521", "agf": 5 },
-            { "no": "7", "ad": "UR BENJA (USA) (Eküri: 4)", "oran": "999.99", "jokey": "M.GARCIA", "form": "11-6066", "agf": 1 }
-          ]
-        },
-        {
-          "no": 4,
-          "ad": "4. Koşu",
-          "saat": "03:25",
-          "mesafe": "1350 Sentetik",
-          "atlar": [
-            { "no": "1", "ad": "SPIRIT TO INSPIRE (USA)", "oran": "115.50", "jokey": "R.BLANCHE", "form": "322325", "agf": 2 },
-            { "no": "2", "ad": "DOMINANT CAITLIN (USA)", "oran": "999.99", "jokey": "A.BENDEZU", "form": "373210", "agf": 6 },
-            { "no": "3", "ad": "INTIMATE (USA)", "oran": "115.50", "jokey": "Y.C.CORREA", "form": "134328", "agf": 1 },
-            { "no": "4", "ad": "TRUE EFFECT (USA)", "oran": "999.99", "jokey": "B.MARTINEZ", "form": "61405", "agf": 8 },
-            { "no": "5", "ad": "DOWNTOWNRITABROWN (USA)", "oran": "1.05", "jokey": "A.JIMENEZ", "form": "421520", "agf": 10 },
-            { "no": "6", "ad": "TUMBLEWEED QUEEN (USA)", "oran": "999.99", "jokey": "S.PAULY", "form": "61609", "agf": 10 },
-            { "no": "7", "ad": "DANCING SHADOWS (USA)", "oran": "999.99", "jokey": "G.RODRIGUEZ", "form": "378936", "agf": 9 },
-            { "no": "8", "ad": "DANGEREUSE (USA)", "oran": "115.50", "jokey": "R.M.JR", "form": "023132", "agf": 3 },
-            { "no": "9", "ad": "JOY GIRL (USA)", "oran": "999.99", "jokey": "I.MONCADA", "form": "534627", "agf": 4 },
-            { "no": "10", "ad": "SEEK AND FIND (USA)", "oran": "7.20", "jokey": "F.D.L.CRUZ", "form": "719675", "agf": 3 },
-            { "no": "11", "ad": "THE PRETTY ONE (USA)", "oran": "999.99", "jokey": "B.BAYS", "form": "513230", "agf": 9 },
-            { "no": "12", "ad": "MY LADY SCARLETT (USA)", "oran": "999.99", "jokey": "S.GONZALEZ", "form": "471436", "agf": 12 },
-            { "no": "13", "ad": "A LITTLE PATIENCE (USA)", "oran": "115.50", "jokey": "A.CRISPIN", "form": "512254", "agf": 7 },
-            { "no": "14", "ad": "CENTEYA (USA)", "oran": "999.99", "jokey": "L.MACHADO", "form": "62-2590", "agf": 14 }
-          ]
-        },
-        {
-          "no": 5,
-          "ad": "5. Koşu",
-          "saat": "03:55",
-          "mesafe": "1200 Sentetik",
-          "atlar": [
-            { "no": "1", "ad": "JACKIES EINOR (USA)", "oran": "999.99", "jokey": "B.MARTINEZ", "form": "29", "agf": 10 },
-            { "no": "2", "ad": "BEAM TRACKER (USA)", "oran": "999.99", "jokey": "Y.O.JR", "form": "26", "agf": 2 },
-            { "no": "3", "ad": "DEFROSTED (USA)", "oran": "999.99", "jokey": "M.GARCIA", "form": "0", "agf": 11 },
-            { "no": "4", "ad": "BIG DON (USA)", "oran": "999.99", "jokey": "F.D.L.CRUZ", "form": "0", "agf": 7 },
-            { "no": "5", "ad": "ONE CENT (USA)", "oran": "999.99", "jokey": "Y.C.CORREA", "form": "54", "agf": 5 },
-            { "no": "6", "ad": "CRISPY COOL (USA)", "oran": "999.99", "jokey": "A.BESCHIZZA", "form": "42", "agf": 2 },
-            { "no": "7", "ad": "ZEE R ONE (USA)", "oran": "999.99", "jokey": "S.PAULY", "form": "485359", "agf": 12 },
-            { "no": "8", "ad": "INIT FOR MOE (USA)", "oran": "999.99", "jokey": "A.ACHARD", "form": "0", "agf": 9 },
-            { "no": "9", "ad": "SKYLERS EARLY VOTE (USA)", "oran": "1.05", "jokey": "M.MURRELL", "form": "0", "agf": 13 },
-            { "no": "10", "ad": "LAGOS (USA)", "oran": "999.99", "jokey": "G.CORRALES", "form": "49", "agf": 3 },
-            { "no": "11", "ad": "GOOD LIES (USA)", "oran": "999.99", "jokey": "G.RODRIGUEZ", "form": "50", "agf": 1 },
-            { "no": "12", "ad": "MCDAVID (USA)", "oran": "999.99", "jokey": "D.CANNON", "form": "75", "agf": 2 },
-            { "no": "13", "ad": "SIX SEVEN CENTS (USA)", "oran": "999.99", "jokey": "M.GARCIA", "form": "50", "agf": 20 }
-          ]
-        },
-        {
-          "no": 6,
-          "ad": "6. Koşu",
-          "saat": "04:25",
-          "mesafe": "1200 Sentetik",
-          "atlar": [
-            { "no": "1", "ad": "LIL TRICK (USA)", "oran": "3.50", "jokey": "G.RODRIGUEZ", "form": "3-18183", "agf": 7 },
-            { "no": "2", "ad": "UNBEATABLE (USA)", "oran": "3.50", "jokey": "V.R.CARRASCO", "form": "1-15324", "agf": 13 },
-            { "no": "3", "ad": "MISTER POSITIVITY (USA)", "oran": "3.50", "jokey": "S.PAULY", "form": "974133", "agf": 2 },
-            { "no": "4", "ad": "MURDOCK (USA)", "oran": "999.99", "jokey": "M.GARCIA", "form": "553277", "agf": 6 },
-            { "no": "5", "ad": "VAPORIZER (USA)", "oran": "999.99", "jokey": "G.CORRALES", "form": "096614", "agf": 10 },
-            { "no": "6", "ad": "KNOW WHO YOU ARE (USA)", "oran": "999.99", "jokey": "D.MACHADO", "form": "1733-41", "agf": 8 },
-            { "no": "7", "ad": "BRODEUR (USA)", "oran": "999.99", "jokey": "Y.O.JR", "form": "5-74248", "agf": 4 },
-            { "no": "8", "ad": "LAMBAY (USA)", "oran": "999.99", "jokey": "H.LEAHEY", "form": "654463", "agf": 9 },
-            { "no": "9", "ad": "GRANDE SORPRESO (USA)", "oran": "3.50", "jokey": "Y.C.CORREA", "form": "231751", "agf": 4 },
-            { "no": "10", "ad": "POLITICALLYCORRECT (USA)", "oran": "3.50", "jokey": "W.A.RODRIGUEZ", "form": "205-66-313", "agf": 33 }
-          ]
-        },
-        {
-          "no": 7,
-          "ad": "7. Koşu",
-          "saat": "04:55",
-          "mesafe": "1700 Tapeta",
-          "atlar": [
-            { "no": "1", "ad": "MR BOBO (USA)", "oran": "14.00", "jokey": "J.ROSADO", "form": "474352", "agf": 1 },
-            { "no": "2", "ad": "INDY FLYER (USA)", "oran": "999.99", "jokey": "F.D.L.CRUZ", "form": "7-2529", "agf": 10 },
-            { "no": "3", "ad": "STELVIO PASS (USA)", "oran": "14.00", "jokey": "L.MACHADO", "form": "256", "agf": 2 },
-            { "no": "4", "ad": "MISTER LANDRY (USA)", "oran": "999.99", "jokey": "A.JIMENEZ", "form": "074355", "agf": 5 },
-            { "no": "5", "ad": "TURNBACK (USA)", "oran": "14.00", "jokey": "G.CORRALES", "form": "430-662", "agf": 3 },
-            { "no": "6", "ad": "PATRIOT MOON (USA)", "oran": "14.00", "jokey": "Y.O.JR", "form": "234-30", "agf": 4 },
-            { "no": "7", "ad": "FLASH THE MAGIC (USA)", "oran": "999.99", "jokey": "D.MACHADO", "form": "674-0", "agf": 9 },
-            { "no": "8", "ad": "DACOLDESTTOEVADOIT (USA)", "oran": "14.00", "jokey": "V.R.CARRASCO", "form": "454", "agf": 9 },
-            { "no": "9", "ad": "SONIC SAINT (USA)", "oran": "1.05", "jokey": "S.GONZALEZ", "form": "06", "agf": 5 },
-            { "no": "10", "ad": "TEND TO YOU (USA)", "oran": "999.99", "jokey": "J.ELLIOTT", "form": "22497", "agf": 7 }
-          ]
-        },
-        {
-          "no": 8,
-          "ad": "8. Koşu",
-          "saat": "05:25",
-          "mesafe": "1600 Tapeta",
-          "atlar": [
-            { "no": "1", "ad": "LUCKY DESTINY (USA)", "oran": "14.70", "jokey": "A.BENDEZU", "form": "441434", "agf": 5 },
-            { "no": "2", "ad": "SPIRIT RAGS (USA)", "oran": "14.70", "jokey": "S.GONZALEZ", "form": "572-635", "agf": 1 },
-            { "no": "3", "ad": "BIG ROG (USA)", "oran": "999.99", "jokey": "D.MACHADO", "form": "131358", "agf": 3 },
-            { "no": "4", "ad": "COASTING BY (USA)", "oran": "14.70", "jokey": "R.M.JR", "form": "144355", "agf": 7 },
-            { "no": "5", "ad": "SHANE FALCO (USA)", "oran": "14.70", "jokey": "A.JIMENEZ", "form": "941217", "agf": 4 },
-            { "no": "6", "ad": "MOONRISE DRIVE (USA)", "oran": "999.99", "jokey": "F.D.L.CRUZ", "form": "177429", "agf": 13 },
-            { "no": "7", "ad": "KNICKS GATE (USA)", "oran": "999.99", "jokey": "G.RODRIGUEZ", "form": "3-76595", "agf": 0 },
-            { "no": "8", "ad": "REDHILL (USA)", "oran": "999.99", "jokey": "C.ROMAN", "form": "147460", "agf": 10 },
-            { "no": "9", "ad": "STAR PROMISE (USA)", "oran": "1.05", "jokey": "S.SANJUR", "form": "206696", "agf": 12 },
-            { "no": "10", "ad": "APOLLO ELEVEN (USA)", "oran": "999.99", "jokey": "O.BOCACHICA", "form": "198246", "agf": 6 },
-            { "no": "11", "ad": "HOUSE OF GOLD (USA)", "oran": "14.70", "jokey": "A.ACHARD", "form": "654744", "agf": 3 },
-            { "no": "12", "ad": "ENJOY THE CRACKEN (USA)", "oran": "999.99", "jokey": "H.LEAHEY", "form": "2-43336", "agf": 11 },
-            { "no": "13", "ad": "MISSIONARY MAN (USA)", "oran": "14.70", "jokey": "Y.O.JR", "form": "313263", "agf": 2 },
-            { "no": "14", "ad": "BLUE COAST (USA)", "oran": "999.99", "jokey": "J.N.HERNANDEZ", "form": "076269", "agf": 8 }
+            {
+              "no": 1,
+              "ad": "ÖRNEK FAVORİ",
+              "jokey": "A. Jokey",
+              "form": "1-1-2-1",
+              "agf": 42,
+              "pist_uyum": 92,
+              "jokey_uyum": 88,
+              "idman": "800/48.9 çok rahat",
+              "form_skor": 95.9,
+              "idman_skor": 88.0,
+              "genel_skor": 90.2,
+              "etiket": "BANKO",
+              "yorum": "Son form 95.9/100, pist uyumu 92/100, idman 88/100 ve %42.0 AGF dengesiyle BANKO adayı."
+            },
+            {
+              "no": 2,
+              "ad": "ÖRNEK PLASE",
+              "jokey": "B. Jokey",
+              "form": "2-3-1-4",
+              "agf": 21,
+              "pist_uyum": 78,
+              "jokey_uyum": 75,
+              "idman": "600/37.2 iyi",
+              "form_skor": 74.5,
+              "idman_skor": 72.0,
+              "genel_skor": 66.8,
+              "etiket": "SÜRPRİZ",
+              "yorum": "Son form 74.5/100, pist uyumu 78/100, idman 72/100 ve %21.0 AGF dengesiyle SÜRPRİZ adayı."
+            },
+            {
+              "no": 3,
+              "ad": "ÖRNEK SÜRPRİZ",
+              "jokey": "C. Jokey",
+              "form": "5-2-4-1",
+              "agf": 9,
+              "pist_uyum": 70,
+              "jokey_uyum": 64,
+              "idman": "600/36.8 diri",
+              "form_skor": 60.3,
+              "idman_skor": 88.0,
+              "genel_skor": 56.2,
+              "etiket": "SÜRPRİZ",
+              "yorum": "Son form 60.3/100, pist uyumu 70/100, idman 88/100 ve %9.0 AGF dengesiyle SÜRPRİZ adayı."
+            }
           ]
         }
       ]
