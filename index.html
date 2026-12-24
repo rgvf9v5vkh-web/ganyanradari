@@ -444,6 +444,123 @@ document.getElementById("vipLoginBtn")?.addEventListener("click", () => {
     init().catch(() => {
       document.getElementById("meta").textContent = "bulten.json okunamadı.";
     });
+    let authMode = "login";
+
+function openAuthModal() {
+  const modal = document.getElementById("authModal");
+  if (!modal) return;
+  modal.style.display = "flex";
+  document.getElementById("authMsg").textContent = "";
+  const loggedBox = document.getElementById("authLoggedBox");
+  if (loggedBox) loggedBox.style.display = isVipActive ? "block" : "none";
+}
+
+function closeAuthModal() {
+  const modal = document.getElementById("authModal");
+  if (modal) modal.style.display = "none";
+}
+
+async function signupWithUsername(username, password) {
+  if (!sb) throw new Error("Supabase SDK yüklü değil.");
+  const clean = username.trim().toLowerCase().replace(/[^a-z0-9._-]/g, "");
+  if (clean.length < 3) throw new Error("Kullanıcı adı en az 3 karakter olmalı.");
+  const email = `${clean}@ganyanradari.local`;
+
+  const { data, error } = await sb.auth.signUp({
+    email,
+    password,
+    options: { data: { username: clean } }
+  });
+  if (error) throw error;
+
+  if (data?.user) {
+    await sb.from("profiles").upsert({ id: data.user.id, username: clean }, { onConflict: "id" });
+  }
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  const loginBtn = document.getElementById("vipLoginBtn");
+  const closeBtn = document.getElementById("authCloseBtn");
+  const tabLogin = document.getElementById("tabLoginBtn");
+  const tabSignup = document.getElementById("tabSignupBtn");
+  const form = document.getElementById("authForm");
+  const logoutBtn = document.getElementById("authLogoutBtn");
+  const msg = document.getElementById("authMsg");
+
+  if (loginBtn) loginBtn.addEventListener("click", openAuthModal);
+  if (closeBtn) closeBtn.addEventListener("click", closeAuthModal);
+
+  if (tabLogin && tabSignup) {
+    tabLogin.addEventListener("click", () => {
+      authMode = "login";
+      document.getElementById("authTitle").textContent = "GanyanRadarı Giriş";
+      msg.textContent = "";
+    });
+    tabSignup.addEventListener("click", () => {
+      authMode = "signup";
+      document.getElementById("authTitle").textContent = "Yeni Hesap Oluştur";
+      msg.textContent = "";
+    });
+  }
+
+  if (form) {
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const username = document.getElementById("authUsername").value;
+      const password = document.getElementById("authPassword").value;
+      msg.textContent = "İşleniyor...";
+      try {
+        if (authMode === "signup") {
+          await signupWithUsername(username, password);
+          msg.textContent = "Kayıt tamamlandı. VIP açıldıysa ödeme sonrası yenile.";
+        } else {
+          await loginWithUsername(username, password);
+          msg.textContent = isVipActive ? "Giriş başarılı, VIP aktif." : "Giriş yapıldı; aktif VIP süresi bulunamadı.";
+        }
+        if (typeof syncVipUI === "function") syncVipUI();
+        if (typeof updateView === "function") updateView();
+        setTimeout(closeAuthModal, 700);
+      } catch (err) {
+        msg.textContent = err?.message || "İşlem başarısız.";
+      }
+    });
+  }
+
+  if (logoutBtn) {
+    logoutBtn.addEventListener("click", async () => {
+      await logoutVip();
+      if (typeof syncVipUI === "function") syncVipUI();
+      if (typeof updateView === "function") updateView();
+      closeAuthModal();
+    });
+  }
+});
   </script>
+<div id="authModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:9999;align-items:center;justify-content:center;padding:16px;">
+  <div style="width:100%;max-width:380px;background:#141821;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:20px;color:#f3f4f6;">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+      <strong id="authTitle">GanyanRadarı Giriş</strong>
+      <button id="authCloseBtn" type="button" style="background:none;border:none;color:#9ca3af;font-size:20px;cursor:pointer;">×</button>
+    </div>
+
+    <div style="display:flex;gap:8px;margin-bottom:12px;">
+      <button id="tabLoginBtn" type="button" style="flex:1;padding:8px;border-radius:8px;border:1px solid #f5c451;background:#f5c451;color:#111;font-weight:700;cursor:pointer;">Giriş Yap</button>
+      <button id="tabSignupBtn" type="button" style="flex:1;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,.18);background:transparent;color:#e5e7eb;cursor:pointer;">Kayıt Ol</button>
+    </div>
+
+    <form id="authForm" style="display:flex;flex-direction:column;gap:10px;">
+      <input id="authUsername" type="text" placeholder="Kullanıcı adı (örn. onur_vip)" required style="padding:10px 12px;border-radius:8px;border:1px solid rgba(255,255,255,.18);background:#0d1017;color:#fff;">
+      <input id="authPassword" type="password" placeholder="Şifre (en az 6 karakter)" minlength="6" required style="padding:10px 12px;border-radius:8px;border:1px solid rgba(255,255,255,.18);background:#0d1017;color:#fff;">
+      <button id="authSubmitBtn" type="submit" style="padding:11px;border-radius:8px;border:none;background:#f5c451;color:#111;font-weight:700;cursor:pointer;">Devam Et</button>
+    </form>
+
+    <div id="authMsg" style="margin-top:10px;font-size:13px;color:#fbbf24;min-height:18px;"></div>
+
+    <div id="authLoggedBox" style="display:none;margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.12);">
+      <button id="authLogoutBtn" type="button" style="width:100%;padding:9px;border-radius:8px;border:1px solid rgba(255,255,255,.2);background:#1f2937;color:#fff;cursor:pointer;">Çıkış Yap</button>
+    </div>
+  </div>
+</div>
+
 </body>
 </html>
