@@ -1,61 +1,88 @@
 {
-  "tarih": "24.12.2026",
-  "guncelleme": "09:50",
+  "tarih": "2026-12-24",
+  "kaynak": "TJK / Beygir takvim özeti",
   "hipodromlar": [
     {
-      "ad": "İstanbul (Veliefendi)",
+      "id": "antalya",
+      "ad": "Antalya",
       "kosular": [
         {
           "no": 1,
-          "saat": "14:30",
-          "mesafe": "1400 Sentetik",
-          "atlar": [
-            {
-              "no": 1,
-              "ad": "ÖRNEK FAVORİ",
-              "jokey": "A. Jokey",
-              "form": "1-1-2-1",
-              "agf": 42,
-              "pist_uyum": 92,
-              "jokey_uyum": 88,
-              "idman": "800/48.9 çok rahat",
-              "form_skor": 95.9,
-              "idman_skor": 88.0,
-              "genel_skor": 90.2,
-              "etiket": "BANKO",
-              "yorum": "Son form 95.9/100, pist uyumu 92/100, idman 88/100 ve %42.0 AGF dengesiyle BANKO adayı."
-            },
-            {
-              "no": 2,
-              "ad": "ÖRNEK PLASE",
-              "jokey": "B. Jokey",
-              "form": "2-3-1-4",
-              "agf": 21,
-              "pist_uyum": 78,
-              "jokey_uyum": 75,
-              "idman": "600/37.2 iyi",
-              "form_skor": 74.5,
-              "idman_skor": 72.0,
-              "genel_skor": 66.8,
-              "etiket": "SÜRPRİZ",
-              "yorum": "Son form 74.5/100, pist uyumu 78/100, idman 72/100 ve %21.0 AGF dengesiyle SÜRPRİZ adayı."
-            },
-            {
-              "no": 3,
-              "ad": "ÖRNEK SÜRPRİZ",
-              "jokey": "C. Jokey",
-              "form": "5-2-4-1",
-              "agf": 9,
-              "pist_uyum": 70,
-              "jokey_uyum": 64,
-              "idman": "600/36.8 diri",
-              "form_skor": 60.3,
-              "idman_skor": 88.0,
-              "genel_skor": 56.2,
-              "etiket": "SÜRPRİZ",
-              "yorum": "Son form 60.3/100, pist uyumu 70/100, idman 88/100 ve %9.0 AGF dengesiyle SÜRPRİZ adayı."
-            }
-          ]
+          "ad": "2 Yaşlı İngilizler — ŞARTLI 5",
+          "mesafe": 1400,
+          "pist": "Sentetik",
+          "ikramiye": 630000,
+          "vipKilitli": false,
+          "atlar": []
+        },
+        {
+          "no": 2,
+          "ad": "3 Yaşlı Araplar — ŞARTLI 3 /DHÖW/D",
+          "mesafe": 1400,
+          "pist": "Kum",
+          "ikramiye": 400000,
+          "vipKilitli": false,
+          "atlar": []
+        },
+        {
+          "no": 3,
+          "ad": "3 ve Yukarı İngilizler — Handikap 16 /H1",
+          "mesafe": 2100,
+          "pist": "Sentetik",
+          "ikramiye": 630000,
+          "vipKilitli": false,
+          "atlar": []
+        },
+        {
+          "no": 4,
+          "ad": "3 ve Yukarı İngilizler — KV-8",
+          "mesafe": 2100,
+          "pist": "Sentetik",
+          "ikramiye": 975000,
+          "vipKilitli": true,
+          "atlar": []
+        }
+      ]
+    },
+    {
+      "id": "izmir",
+      "ad": "İzmir",
+      "kosular": [
+        {
+          "no": 1,
+          "ad": "3 ve Yukarı İngilizler — ŞARTLI 5",
+          "mesafe": 1400,
+          "pist": "Kum",
+          "ikramiye": 630000,
+          "vipKilitli": false,
+          "atlar": []
+        },
+        {
+          "no": 2,
+          "ad": "2 Yaşlı İngilizler — Maiden /D",
+          "mesafe": 1400,
+          "pist": "Kum",
+          "ikramiye": 545000,
+          "vipKilitli": false,
+          "atlar": []
+        },
+        {
+          "no": 3,
+          "ad": "3 Yaşlı İngilizler — Handikap 14 /H1",
+          "mesafe": 1900,
+          "pist": "Kum",
+          "ikramiye": 400000,
+          "vipKilitli": false,
+          "atlar": []
+        },
+        {
+          "no": 4,
+          "ad": "4 ve Yukarı Araplar — Handikap 17 /DHÖW/H1",
+          "mesafe": 1900,
+          "pist": "Kum",
+          "ikramiye": 680000,
+          "vipKilitli": true,
+          "atlar": []
         }
       ]
     }
