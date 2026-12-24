@@ -726,12 +726,54 @@ document.getElementById("vipBuyBtn")?.addEventListener("click", () => {
 
   setVipPlan(window.selectedVipDays);
 })();
-    document.addEventListener("pointerdown", (e) => {
-  const m = document.getElementById("vipPlanModal");
-  if (!m || m.hidden) return;
-  const hit = e.target.closest("#vipPlanModal .gr-plan, #confirmVipPlanBtn");
-  if (hit) alert("TIKLANDI: " + (hit.dataset.days || hit.id));
-}, true);
+  (function () {
+  const modal = document.getElementById("vipPlanModal");
+  const confirmBtn = document.getElementById("confirmVipPlanBtn");
+  if (!modal) return;
+
+  window.selectedVipDays = Number(window.selectedVipDays || 7);
+
+  function applyPlanSelection(days) {
+    const valid = [1, 7, 30].includes(Number(days)) ? Number(days) : 7;
+    window.selectedVipDays = valid;
+
+    modal.querySelectorAll(".gr-plan").forEach((btn) => {
+      const active = Number(btn.dataset.days) === valid;
+      btn.setAttribute("aria-pressed", String(active));
+      btn.classList.toggle("is-active", active);
+      btn.style.borderColor = active ? "#d4af37" : "";
+      btn.style.boxShadow = active ? "0 0 0 1px #d4af37" : "";
+    });
+  }
+
+  modal.addEventListener(
+    "pointerdown",
+    (e) => {
+      const planBtn = e.target.closest(".gr-plan");
+      if (planBtn && modal.contains(planBtn)) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        applyPlanSelection(planBtn.dataset.days);
+        return;
+      }
+
+      const btn = e.target.closest("#confirmVipPlanBtn");
+      if (btn) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        const days = Number(window.selectedVipDays || 7);
+        if (typeof window.startVipCheckout === "function") {
+          window.startVipCheckout(days);
+        } else {
+          alert(`${days} Günlük VIP paket seçildi.`);
+        }
+      }
+    },
+    true
+  );
+
+  applyPlanSelection(window.selectedVipDays);
+})();
   </script>
 <div id="authModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:9999;align-items:center;justify-content:center;padding:16px;">
   <div style="width:100%;max-width:380px;background:#141821;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:20px;color:#f3f4f6;">
