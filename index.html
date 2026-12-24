@@ -262,6 +262,77 @@ body {
   overflow: hidden;
   border-radius: 16px;
 }
+    #vipPlanModal,
+#vipPlanModal.modal {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 99999 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 16px !important;
+  background: rgba(5, 8, 14, 0.78) !important;
+  backdrop-filter: blur(4px);
+}
+#vipPlanModal[hidden],
+#vipPlanModal.modal[hidden] {
+  display: none !important;
+}
+#vipPlanModal .gr-card {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 !important;
+  background: #141922 !important;
+  border: 1px solid rgba(245, 196, 81, 0.35) !important;
+  border-radius: 20px !important;
+  padding: 20px !important;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75) !important;
+}
+#vipPlanModal .gr-plans {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 8px !important;
+  margin: 14px 0 16px !important;
+}
+#vipPlanModal .gr-plan {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 2px;
+  padding: 12px 6px !important;
+  border-radius: 14px !important;
+  background: #1b2230 !important;
+  border: 1px solid rgba(148, 163, 184, 0.25) !important;
+  color: #f8fafc !important;
+}
+#vipPlanModal .gr-plan[aria-pressed="true"] {
+  background: rgba(245, 196, 81, 0.16) !important;
+  border-color: #f5c451 !important;
+  box-shadow: 0 0 0 1px #f5c451 !important;
+}
+#confirmVipPlanBtn {
+  width: 100%;
+  padding: 13px 16px;
+  border: 0;
+  border-radius: 12px;
+  background: #f5c451;
+  color: #111318;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+#closeVipPlanBtn {
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px 14px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 12px;
+  background: transparent;
+  color: #cbd5e1;
+  font-size: 13px;
+  cursor: pointer;
+}
 </style>
 </head>
 <body>
