@@ -282,8 +282,7 @@ async function checkVipStatus() {
 async function refreshVipState({ recheck = true } = {}) {
   if (recheck && typeof checkVipStatus === "function") await checkVipStatus();
   if (typeof syncVipUI === "function") syncVipUI();
-  if (typeof updateView === "function") updateView();
-  if (typeof renderBulten === "function" && bultenData) renderBulten(bultenData);
+  if (typeof window.updateView === "function") window.updateView();
 }
 
 async function loginWithUsername(username, password) {
@@ -435,7 +434,7 @@ document.getElementById("vipLoginBtn")?.addEventListener("click", async (e) => {
       document.getElementById("meta").textContent =
         `Tarih: ${bultenData.tarih || "-"} · Güncelleme: ${bultenData.guncelleme || "-"} · Otomatik Tahmin Aktif`;
 
-      const updateView = () => renderHipodrom(hipodromlar[Number(select.value) || 0]);
+      window.updateView = () => renderHipodrom(hipodromlar[Number(select.value) || 0]);
       select.addEventListener("change", updateView);
 
 
@@ -518,8 +517,7 @@ document.addEventListener("DOMContentLoaded", () => {
           await loginWithUsername(username, password);
           msg.textContent = isVipActive ? "Giriş başarılı, VIP aktif." : "Giriş yapıldı; aktif VIP süresi bulunamadı.";
         }
-        if (typeof syncVipUI === "function") syncVipUI();
-        if (typeof updateView === "function") updateView();
+        await refreshVipState();
         setTimeout(closeAuthModal, 700);
       } catch (err) {
         msg.textContent = err?.message || "İşlem başarısız.";
@@ -530,8 +528,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (logoutBtn) {
     logoutBtn.addEventListener("click", async () => {
       await logoutVip();
-      if (typeof syncVipUI === "function") syncVipUI();
-      if (typeof updateView === "function") updateView();
+      if (typeof window.updateView === "function") window.updateView();
       closeAuthModal();
     });
   }
