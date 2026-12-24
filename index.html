@@ -284,7 +284,7 @@ document.getElementById("vipLoginBtn")?.addEventListener("click", () => {
             </div>
             ${atSatirlari}
             ${renderTahminHTML(kosu, idx)}
-            ${kosu.uzmanYorumu ? `<div class="uzman-box"><strong>Uzman Yorumu:</strong> ${kosu.uzmanYorumu}</div>` : ""}
+            ${kosu.uzmanYorumu && (!kosu.vipKilitli || isVipUser) ? `<div class="uzman-box"><strong>Uzman Yorumu:</strong> ${kosu.uzmanYorumu}</div>` : ""}
           </div>
         `;
       }).join("");
