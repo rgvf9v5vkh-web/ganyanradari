@@ -200,20 +200,19 @@ body {
 .brand-accent {
   color: #f5c451;
 }
-html,
-body {
+#kosular,
+#kosular > * {
+  width: 100%;
   max-width: 100%;
-  overflow-x: hidden;
+  min-width: 0;
+  box-sizing: border-box;
+  float: none;
+  position: static;
 }
 
-#kosular,
-.kosu-card,
-.uzman-box,
-.tahmin-box {
-  min-width: 0;
+#kosular * {
   max-width: 100%;
   box-sizing: border-box;
-  overflow-wrap: anywhere;
 }
 </style>
 </head>
