@@ -1,88 +1,211 @@
 {
   "tarih": "2026-12-24",
-  "kaynak": "TJK / Beygir takvim özeti",
+  "guncelleme": "12:05",
   "hipodromlar": [
-    {
-      "id": "antalya",
-      "ad": "Antalya",
-      "kosular": [
-        {
-          "no": 1,
-          "ad": "2 Yaşlı İngilizler — ŞARTLI 5",
-          "mesafe": 1400,
-          "pist": "Sentetik",
-          "ikramiye": 630000,
-          "vipKilitli": false,
-          "atlar": []
-        },
-        {
-          "no": 2,
-          "ad": "3 Yaşlı Araplar — ŞARTLI 3 /DHÖW/D",
-          "mesafe": 1400,
-          "pist": "Kum",
-          "ikramiye": 400000,
-          "vipKilitli": false,
-          "atlar": []
-        },
-        {
-          "no": 3,
-          "ad": "3 ve Yukarı İngilizler — Handikap 16 /H1",
-          "mesafe": 2100,
-          "pist": "Sentetik",
-          "ikramiye": 630000,
-          "vipKilitli": false,
-          "atlar": []
-        },
-        {
-          "no": 4,
-          "ad": "3 ve Yukarı İngilizler — KV-8",
-          "mesafe": 2100,
-          "pist": "Sentetik",
-          "ikramiye": 975000,
-          "vipKilitli": true,
-          "atlar": []
-        }
-      ]
-    },
     {
       "id": "izmir",
       "ad": "İzmir",
       "kosular": [
         {
           "no": 1,
-          "ad": "3 ve Yukarı İngilizler — ŞARTLI 5",
-          "mesafe": 1400,
+          "ad": "1. Koşu — ŞARTLI 3 /DHÖW/Y",
+          "saat": "14:30",
+          "mesafe": 1600,
           "pist": "Kum",
-          "ikramiye": 630000,
           "vipKilitli": false,
-          "atlar": []
+          "atlar": [
+            { "no": 3, "ad": "DAYANIKLI TAY", "jokey": "B. Bülbül", "oran": 2.3, "agfYesil": true, "yuzde": 46, "rol": "BANKO", "analiz": "Yeşil AGF favorisi; 2.30 ganyan ve 1.49.84 referansıyla grubun ilk adayı." },
+            { "no": 1, "ad": "ÇEŞME KALESİ", "jokey": "E. Akpınar", "oran": 5.7, "agfYesil": false, "yuzde": 24, "rol": "PLASE", "analiz": "74 HP ve 1.53.10 dereceyle tempo bozulursa en yakın rakip." },
+            { "no": 5, "ad": "BAY TAYLAN", "jokey": "S. Bağlıç", "oran": 3.7, "agfYesil": false, "yuzde": 16, "rol": "SÜRPRİZ", "analiz": "87 HP puanıyla fotoya kadar zorlayabilecek isim." }
+          ]
         },
         {
           "no": 2,
-          "ad": "2 Yaşlı İngilizler — Maiden /D",
-          "mesafe": 1400,
+          "ad": "2. Koşu — ŞARTLI 5",
+          "saat": "15:00",
+          "mesafe": 1200,
           "pist": "Kum",
-          "ikramiye": 545000,
           "vipKilitli": false,
-          "atlar": []
+          "atlar": [
+            { "no": 1, "ad": "SAYOKAN", "jokey": "M. M. Bilgin", "oran": 1.4, "agfYesil": true, "yuzde": 52, "rol": "BANKO", "analiz": "Yeşil AGF favorisi; 1.40 ganyan ve 1.13.95 dereceyle süratli grupta önde." },
+            { "no": 2, "ad": "ANGEL DRACARYS", "jokey": "N. Avcı", "oran": 8.95, "agfYesil": false, "yuzde": 22, "rol": "PLASE", "analiz": "81 HP ve 1.15.33 dereceyle ikincilikte güçlü." },
+            { "no": 4, "ad": "MUKKİ", "jokey": "M. Çiçek", "oran": 3.35, "agfYesil": false, "yuzde": 12, "rol": "SÜRPRİZ", "analiz": "Kısa mesafede hata kollayan sürpriz adayı." }
+          ]
         },
         {
           "no": 3,
-          "ad": "3 Yaşlı İngilizler — Handikap 14 /H1",
+          "ad": "3. Koşu — Handikap 16 /DHÖW",
+          "saat": "15:30",
           "mesafe": 1900,
           "pist": "Kum",
-          "ikramiye": 400000,
           "vipKilitli": false,
-          "atlar": []
+          "atlar": [
+            { "no": 1, "ad": "FREE BLOOD", "jokey": "M. M. Bilgin", "oran": 51.9, "agfYesil": false, "yuzde": 30, "rol": "BANKO", "analiz": "85 HP ve 2.16.09 dereceyle kalabalık grupta öne çıkan profil." },
+            { "no": 3, "ad": "SERİNTEPE", "jokey": "B. Bülbül", "oran": 18.75, "agfYesil": false, "yuzde": 26, "rol": "PLASE", "analiz": "84 HP ve 2.16.80 dereceyle yakın takipçi." },
+            { "no": 4, "ad": "JÖN ROME", "jokey": "O. Fözen", "oran": 65.4, "agfYesil": false, "yuzde": 17, "rol": "SÜRPRİZ", "analiz": "81 HP ile uzayan mesafede değerlendirilebilir." }
+          ]
         },
         {
           "no": 4,
-          "ad": "4 ve Yukarı Araplar — Handikap 17 /DHÖW/H1",
-          "mesafe": 1900,
+          "ad": "4. Koşu — Handikap 14 /H1",
+          "saat": "16:00",
+          "mesafe": 1800,
           "pist": "Kum",
-          "ikramiye": 680000,
           "vipKilitli": true,
-          "atlar": []
+          "atlar": [
+            { "no": 4, "ad": "PERFECT WHITE", "jokey": "M. M. Bilgin", "oran": 13.15, "agfYesil": true, "yuzde": 42, "rol": "BANKO", "analiz": "Yeşil AGF favorisi; 1800 metreye yatkın profili ve istikrarlı son düzlük temposuyla ilk sırada." },
+            { "no": 6, "ad": "THE LAST GRIFFIN (Eküri: 8. PARMIGIANO)", "jokey": "B. Baguç", "oran": 3.25, "agfYesil": false, "yuzde": 27, "rol": "PLASE", "analiz": "Eküri avantajı ve 3.25 ganyan bandıyla favoriyi en çok zorlayacak ikili." },
+            { "no": 9, "ad": "BRAVE VICTORY", "jokey": "N. Avcı", "oran": 5.7, "agfYesil": false, "yuzde": 16, "rol": "SÜRPRİZ", "analiz": "Uygun sıklet ve jokey uyumuyla temponun bozulduğu senaryoda değerlendirilebilir." }
+          ]
+        },
+        {
+          "no": 5,
+          "ad": "5. Koşu — Maiden /D",
+          "saat": "16:30",
+          "mesafe": 1400,
+          "pist": "Kum",
+          "vipKilitli": false,
+          "atlar": [
+            { "no": 9, "ad": "THE LEGACY", "jokey": "M. M. Bilgin", "oran": 13.4, "agfYesil": true, "yuzde": 42, "rol": "BANKO", "analiz": "Yeşil AGF desteği ve 1.31.26 dereceyle maiden grupta ilk sırada." },
+            { "no": 2, "ad": "GLOWWORM", "jokey": "O. Fözen", "oran": 10.3, "agfYesil": false, "yuzde": 23, "rol": "PLASE", "analiz": "Form grafiğiyle ilk ikide yer bulmaya yakın." },
+            { "no": 1, "ad": "BLUE STARLINK", "jokey": "O. Yıldız", "oran": 47.95, "agfYesil": false, "yuzde": 15, "rol": "SÜRPRİZ", "analiz": "1.34.47 referansıyla sürpriz kuponlarda." }
+          ]
+        },
+        {
+          "no": 6,
+          "ad": "6. Koşu — Handikap 15 /H1",
+          "saat": "17:00",
+          "mesafe": 2000,
+          "pist": "Kum",
+          "vipKilitli": false,
+          "atlar": [
+            { "no": 4, "ad": "BEYOND THE SEA (Eküri: 6. DOĞU ASLANI)", "jokey": "İ. S. Söğüt", "oran": 24.4, "agfYesil": false, "yuzde": 35, "rol": "BANKO", "analiz": "Eküri desteği ve 2.09.42 dereceyle 2000 metrede öne çıkıyor." },
+            { "no": 5, "ad": "EMEĞİN KARŞILIĞI", "jokey": "N. Avcı", "oran": 13.7, "agfYesil": false, "yuzde": 26, "rol": "PLASE", "analiz": "Yüksek AGF/form dengesiyle güçlü rakip." },
+            { "no": 1, "ad": "YILMAKENAN", "jokey": "Y. Gökçe", "oran": 2.85, "agfYesil": false, "yuzde": 18, "rol": "SÜRPRİZ", "analiz": "Düşük ganyanla temponun sertleştiği koşuda şanslı." }
+          ]
+        },
+        {
+          "no": 7,
+          "ad": "7. Koşu — ŞARTLI 5",
+          "saat": "17:30",
+          "mesafe": 1400,
+          "pist": "Kum",
+          "vipKilitli": false,
+          "atlar": [
+            { "no": 9, "ad": "İCE BEAR", "jokey": "B. Çetin", "oran": 33.6, "agfYesil": false, "yuzde": 35, "rol": "BANKO", "analiz": "1.26.44 derece ve form grafiğiyle önde." },
+            { "no": 3, "ad": "OBRADA", "jokey": "M. Kayiş", "oran": 12.1, "agfYesil": false, "yuzde": 24, "rol": "PLASE", "analiz": "1.25.45 referansıyla ciddi rakip." },
+            { "no": 4, "ad": "LODATO", "jokey": "M. Göl", "oran": 8.85, "agfYesil": false, "yuzde": 18, "rol": "SÜRPRİZ", "analiz": "1.26.64 dereceyle sürpriz adayı." }
+          ]
+        },
+        {
+          "no": 8,
+          "ad": "8. Koşu — Maiden /D",
+          "saat": "18:00",
+          "mesafe": 1400,
+          "pist": "Kum",
+          "vipKilitli": false,
+          "atlar": [
+            { "no": 5, "ad": "STEVİA", "jokey": "M. Çiçek", "oran": 24.75, "agfYesil": false, "yuzde": 34, "rol": "BANKO", "analiz": "1.30.54 dereceyle grubun temposuna yatkın." },
+            { "no": 6, "ad": "ADAPAZARLIM", "jokey": "A. İncİ", "oran": 46.55, "agfYesil": false, "yuzde": 24, "rol": "PLASE", "analiz": "Kısa mesafede yakın takipçi." },
+            { "no": 1, "ad": "MAGİC SURPRİSE", "jokey": "O. Yıldız", "oran": 27.75, "agfYesil": false, "yuzde": 17, "rol": "SÜRPRİZ", "analiz": "1.31.31 dereceyle sürpriz seçeneği." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "antalya",
+      "ad": "Antalya",
+      "kosular": [
+        {
+          "no": 1,
+          "ad": "1. Koşu — Maiden /DHÖW",
+          "saat": "17:30",
+          "mesafe": 1400,
+          "pist": "Sentetik",
+          "vipKilitli": false,
+          "atlar": [
+            { "no": 9, "ad": "ELİFCİM", "jokey": "S. Çelik", "oran": 3.3, "agfYesil": true, "yuzde": 41, "rol": "BANKO", "analiz": "Yeşil AGF favorisi; 31 HP ve 3.30 ganyanla sentetikte ilk sırada." },
+            { "no": 10, "ad": "YILDIZLAR PRENSESİ", "jokey": "E. Aktuğ", "oran": 1.85, "agfYesil": false, "yuzde": 25, "rol": "PLASE", "analiz": "Düşük ganyanla ikincilikte güçlü." },
+            { "no": 1, "ad": "TEMERARİO", "jokey": "E. Çankaya", "oran": 999.99, "agfYesil": false, "yuzde": 14, "rol": "SÜRPRİZ", "analiz": "36 HP tecrübesiyle yüksek oranlı sigorta." }
+          ]
+        },
+        {
+          "no": 2,
+          "ad": "2. Koşu — ŞARTLI 5",
+          "saat": "18:00",
+          "mesafe": 1400,
+          "pist": "Sentetik",
+          "vipKilitli": false,
+          "atlar": [
+            { "no": 1, "ad": "DRAGON IS FATHER", "jokey": "U. Temur", "oran": 8.65, "agfYesil": true, "yuzde": 44, "rol": "BANKO", "analiz": "Yeşil AGF favorisi; 54 HP ve 1.25.72 dereceyle önde." },
+            { "no": 7, "ad": "Mİ GULİETTA", "jokey": "M. S. Çelik", "oran": 2.7, "agfYesil": false, "yuzde": 24, "rol": "PLASE", "analiz": "Düşük ganyan ve düzenli formuyla rakip." },
+            { "no": 2, "ad": "HAS TURBO", "jokey": "M. S. Çelik", "oran": 8.6, "agfYesil": false, "yuzde": 16, "rol": "SÜRPRİZ", "analiz": "1.25.82 referansıyla sürpriz adayı." }
+          ]
+        },
+        {
+          "no": 3,
+          "ad": "3. Koşu — ŞARTLI 3 /DHÖW",
+          "saat": "19:00",
+          "mesafe": 1400,
+          "pist": "Kum",
+          "vipKilitli": false,
+          "atlar": [
+            { "no": 4, "ad": "ESRİN HATUN (Eküri: 9. KIZIM ERVA)", "jokey": "Ç. Taşcı", "oran": 37.8, "agfYesil": false, "yuzde": 38, "rol": "BANKO", "analiz": "Eküri gücü ve 1.41.14 dereceyle öne çıkıyor." },
+            { "no": 1, "ad": "AYANA", "jokey": "M. Tekpetek", "oran": 37.8, "agfYesil": false, "yuzde": 25, "rol": "PLASE", "analiz": "1.40.58 dereceyle güçlü rakip." },
+            { "no": 2, "ad": "BİTTER ÇİKOLATA", "jokey": "V. Abiş", "oran": 75.6, "agfYesil": false, "yuzde": 17, "rol": "SÜRPRİZ", "analiz": "1.39.45 referansıyla sürpriz kuponlarda." }
+          ]
+        },
+        {
+          "no": 4,
+          "ad": "4. Koşu — ŞARTLI 5 /DHÖW",
+          "saat": "19:30",
+          "mesafe": 1800,
+          "pist": "Sentetik",
+          "vipKilitli": true,
+          "atlar": [
+            { "no": 1, "ad": "MOTOR", "jokey": "Serh. Çelik", "oran": 25.75, "agfYesil": false, "yuzde": 36, "rol": "BANKO", "analiz": "88 HP puanı ve sentetikte sert tempo kapasitesiyle öne çıkıyor." },
+            { "no": 6, "ad": "ÇELİKOVİÇ (Eküri: 8. YEDİKARDEŞLER)", "jokey": "H. Çizik", "oran": 7.85, "agfYesil": false, "yuzde": 27, "rol": "PLASE", "analiz": "Eküri desteği ve 1.49.45 dereceyle yakın rakip." },
+            { "no": 7, "ad": "SUBİKE", "jokey": "A. Aslan", "oran": 999.99, "agfYesil": false, "yuzde": 16, "rol": "SÜRPRİZ", "analiz": "Hafif sıkletle temponun hızlanması halinde etkili." }
+          ]
+        },
+        {
+          "no": 5,
+          "ad": "5. Koşu — KV-9",
+          "saat": "20:00",
+          "mesafe": 2100,
+          "pist": "Sentetik",
+          "vipKilitli": false,
+          "atlar": [
+            { "no": 7, "ad": "WHISPER OF VICTORY", "jokey": "M. Akyavuz", "oran": 1.85, "agfYesil": false, "yuzde": 42, "rol": "BANKO", "analiz": "1.85 ganyan ve mesafe uyumuyla favori." },
+            { "no": 1, "ad": "KİNJAL", "jokey": "A. Kurşun", "oran": 11.35, "agfYesil": false, "yuzde": 25, "rol": "PLASE", "analiz": "2.10.27 referansıyla en yakın rakip." },
+            { "no": 2, "ad": "TREASURE ISLAND (Eküri: 3. MONEY WELL SPENT)", "jokey": "V. Abiş", "oran": 999.99, "agfYesil": false, "yuzde": 18, "rol": "SÜRPRİZ", "analiz": "Eküri desteğiyle sürpriz arayanlar için." }
+          ]
+        },
+        {
+          "no": 6,
+          "ad": "6. Koşu — Maiden",
+          "saat": "20:30",
+          "mesafe": 1500,
+          "pist": "Sentetik",
+          "vipKilitli": false,
+          "atlar": [
+            { "no": 8, "ad": "MISS VİRGİNİA", "jokey": "T. Yıldız", "oran": 4.0, "agfYesil": false, "yuzde": 35, "rol": "BANKO", "analiz": "34 HP ve 4.00 ganyanla grubun hazır isimlerinden." },
+            { "no": 1, "ad": "HUNTER MAN", "jokey": "H. Çizik", "oran": 94.0, "agfYesil": false, "yuzde": 22, "rol": "PLASE", "analiz": "32 HP ile takipte." },
+            { "no": 5, "ad": "ROCİNANTE", "jokey": "V. Abiş", "oran": 94.0, "agfYesil": false, "yuzde": 17, "rol": "SÜRPRİZ", "analiz": "29 HP ile sürpriz adayı." }
+          ]
+        },
+        {
+          "no": 7,
+          "ad": "7. Koşu — Handikap 16 /H2",
+          "saat": "21:00",
+          "mesafe": 2100,
+          "pist": "Sentetik",
+          "vipKilitli": false,
+          "atlar": [
+            { "no": 6, "ad": "SİLVEN", "jokey": "M. S. Çelik", "oran": 4.3, "agfYesil": false, "yuzde": 38, "rol": "BANKO", "analiz": "54 HP ve 2.11.98 dereceyle mesafede avantajlı." },
+            { "no": 1, "ad": "ASPENDİP", "jokey": "Sal. Çelik", "oran": 27.1, "agfYesil": false, "yuzde": 25, "rol": "PLASE", "analiz": "72 HP ile güçlü rakip." },
+            { "no": 9, "ad": "RHYTHMOFTHESTARS", "jokey": "A. Vural", "oran": 27.1, "agfYesil": false, "yuzde": 16, "rol": "SÜRPRİZ", "analiz": "38 HP ile sürpriz seçeneği." }
+          ]
         }
       ]
     }
