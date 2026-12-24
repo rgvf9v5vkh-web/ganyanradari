@@ -174,11 +174,47 @@ body {
   border-color: rgba(255, 255, 255, 0.35);
   color: #ffffff;
 }
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #f9fafb;
+  white-space: nowrap;
+}
+
+.brand-mark {
+  width: 28px;
+  height: 28px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  background: rgba(245, 196, 81, 0.12);
+  border: 1px solid rgba(245, 196, 81, 0.35);
+  color: #e5e7eb;
+  flex-shrink: 0;
+}
+
+.brand-accent {
+  color: #f5c451;
+}
 </style>
 </head>
 <body>
   <div class="topbar">
-    <div class="brand">GanyanRadarı</div>
+    <div class="brand">
+  <span class="brand-mark" aria-hidden="true">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 12L17.5 6.5" stroke="#f5c451" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="17.5" cy="6.5" r="2.2" fill="#f5c451"/>
+    </svg>
+  </span>
+  <span class="brand-text">Ganyan<span class="brand-accent">Radarı</span></span>
+</div>
     <div class="controls">
       <select id="hipodromSelect"></select>
         <button id="vipBuyBtn" class="vip-btn" type="button">VIP Al</button>
