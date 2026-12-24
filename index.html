@@ -215,6 +215,48 @@ body {
   max-width: 100%;
   box-sizing: border-box;
 }
+      .gr-shell {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 20px 16px 40px;
+  }
+  .gr-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .gr-plans {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin: 14px 0 18px;
+  }
+  .gr-plan {
+    background: var(--card-2);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 10px;
+    text-align: center;
+    color: var(--text);
+    cursor: pointer;
+  }
+  .gr-plan[aria-pressed="true"] {
+    border-color: var(--ok);
+    box-shadow: 0 0 0 1px var(--ok);
+  }
+  .gr-footer-note {
+    margin-top: 28px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 12px;
+    text-align: center;
+  }
+  @media (max-width: 520px) {
+    .gr-plans { grid-template-columns: 1fr; }
+  }
 </style>
 </head>
 <body>
@@ -533,6 +575,21 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
+    let selectedVipDays = 7;
+
+document.querySelectorAll("#vipPlanModal .gr-plan").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    selectedVipDays = Number(btn.dataset.days);
+    document.querySelectorAll("#vipPlanModal .gr-plan").forEach((el) => {
+      el.setAttribute("aria-pressed", String(el === btn));
+    });
+  });
+});
+
+document.getElementById("vipBuyBtn")?.addEventListener("click", () => {
+  const modal = document.getElementById("vipPlanModal");
+  if (modal) modal.hidden = false;
+});
   </script>
 <div id="authModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:9999;align-items:center;justify-content:center;padding:16px;">
   <div style="width:100%;max-width:380px;background:#141821;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:20px;color:#f3f4f6;">
@@ -559,6 +616,27 @@ document.addEventListener("DOMContentLoaded", () => {
     </div>
   </div>
 </div>
+<div id="vipPlanModal" class="modal" hidden>
+  <div class="gr-card">
+    <h3>VIP Paket Seç</h3>
+    <p class="muted">4–6. koşu analizleri seçtiğin süre boyunca anında açılır.</p>
+    <div class="gr-plans" role="group" aria-label="VIP Paketler">
+      <button type="button" class="gr-plan" data-days="1" aria-pressed="false">
+        <strong>1 Gün</strong><br><span class="muted">Hızlı erişim</span>
+      </button>
+      <button type="button" class="gr-plan" data-days="7" aria-pressed="true">
+        <strong>7 Gün</strong><br><span class="muted">Haftalık</span>
+      </button>
+      <button type="button" class="gr-plan" data-days="30" aria-pressed="false">
+        <strong>30 Gün</strong><br><span class="muted">Aylık</span>
+      </button>
+    </div>
+    <button type="button" id="confirmVipPlanBtn">Devam Et</button>
+  </div>
+</div>
 
+<footer class="gr-footer-note">
+  18+ Bilinçli Oyun · Tahmin ve istatistikler bilgilendirme amaçlıdır.
+</footer>
 </body>
 </html>
