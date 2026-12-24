@@ -257,6 +257,35 @@ body {
   @media (max-width: 520px) {
     .gr-plans { grid-template-columns: 1fr; }
   }
+    .gr-card .gr-card,
+.gr-card .card,
+.card .gr-card,
+.card .card {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+}
+#kosular {
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+#vipPlanModal.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.72);
+}
+#vipPlanModal.modal[hidden] {
+  display: none;
+}
 </style>
 </head>
 <body>
