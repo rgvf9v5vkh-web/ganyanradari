@@ -279,6 +279,12 @@ async function checkVipStatus() {
     return false;
   }
 }
+async function refreshVipState({ recheck = true } = {}) {
+  if (recheck && typeof checkVipStatus === "function") await checkVipStatus();
+  if (typeof syncVipUI === "function") syncVipUI();
+  if (typeof updateView === "function") updateView();
+  if (typeof renderBulten === "function" && bultenData) renderBulten(bultenData);
+}
 
 async function loginWithUsername(username, password) {
   if (!sb) throw new Error("Supabase SDK yüklü değil.");
@@ -286,13 +292,14 @@ async function loginWithUsername(username, password) {
   const email = clean.includes("@") ? clean : `${clean}@ganyanradari.local`;
   const { error } = await sb.auth.signInWithPassword({ email, password });
   if (error) throw error;
-  await checkVipStatus();
+  await refreshVipState();
 }
 
 async function logoutVip() {
   if (sb) await sb.auth.signOut();
   isVipActive = false;
   localStorage.setItem("vip_active", "0");
+    await refreshVipState({ recheck: false });
 }
 document.getElementById("vipBuyBtn")?.addEventListener("click", (e) => {
   e.preventDefault();
