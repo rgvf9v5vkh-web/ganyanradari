@@ -726,15 +726,7 @@ document.getElementById("vipBuyBtn")?.addEventListener("click", () => {
 
   setVipPlan(window.selectedVipDays);
 })();
-  (function () {
-  const modal = document.getElementById("vipPlanModal");
-  const confirmBtn = document.getElementById("confirmVipPlanBtn");
-  if (!modal) return;
-
-  window.selectedVipDays = Number(window.selectedVipDays || 7);
-
-  function applyPlanSelection(days) {
-    document.addEventListener("pointerdown", (e) => {
+  document.addEventListener("pointerdown", (e) => {
   const modal = document.getElementById("vipPlanModal");
   if (!modal || modal.hidden) return;
 
