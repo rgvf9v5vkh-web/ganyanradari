@@ -535,8 +535,8 @@ document.getElementById("vipLoginBtn")?.addEventListener("click", async (e) => {
             </div>
             ${atSatirlari}
             ${renderTahminHTML(kosu, idx)}
-            ${kosu.uzmanYorumu && (isVipActive || idx < 3) ? `<div class="uzman-box"><strong>Uzman Yorumu:</strong> ${kosu.uzmanYorumu}</div>` : ""}
-        `;
+            ${kosu.uzmanYorumu && (isVipActive || idx < 3) ? `<div class="uzman-yorum"><strong>Uzman Yorumu:</strong> ${kosu.uzmanYorumu}</div>` : ""}
+                  </div>`;
       }).join("");
     }
 
