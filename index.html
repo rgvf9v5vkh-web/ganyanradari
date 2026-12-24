@@ -666,6 +666,66 @@ document.getElementById("vipBuyBtn")?.addEventListener("click", () => {
   const modal = document.getElementById("vipPlanModal");
   if (modal) modal.hidden = false;
 });
+    (function () {
+  const modal = document.getElementById("vipPlanModal");
+  const confirmBtn = document.getElementById("confirmVipPlanBtn");
+  if (!modal) return;
+
+  window.selectedVipDays = Number(window.selectedVipDays || 7);
+
+  function setVipPlan(days) {
+    const validDays = [1, 7, 30].includes(Number(days)) ? Number(days) : 7;
+    window.selectedVipDays = validDays;
+
+    modal.querySelectorAll(".gr-plan").forEach((btn) => {
+      const isSelected = Number(btn.dataset.days) === validDays;
+      btn.setAttribute("aria-pressed", String(isSelected));
+      btn.classList.toggle("is-active", isSelected);
+    });
+  }
+
+  // Delegasyon: butonun içindeki yazı veya kutuya basılsa da yakalar
+  modal.addEventListener("click", (e) => {
+    const planBtn = e.target.closest(".gr-plan");
+    if (planBtn && modal.contains(planBtn)) {
+      e.preventDefault();
+      e.stopPropagation();
+      setVipPlan(planBtn.dataset.days);
+      return;
+    }
+
+    if (e.target === modal) {
+      modal.hidden = true;
+    }
+  });
+
+  if (confirmBtn) {
+    confirmBtn.addEventListener("click", async (e) => {
+      e.preventDefault();
+      const days = Number(window.selectedVipDays || 7);
+      const origText = confirmBtn.textContent;
+      confirmBtn.disabled = true;
+      confirmBtn.textContent = "İşleniyor...";
+
+      try {
+        // Buraya kendi ödeme / webhook / Supabase fonksiyonunu bağla
+        if (typeof window.startVipCheckout === "function") {
+          await window.startVipCheckout(days);
+        } else {
+          alert(`${days} Günlük VIP paket seçildi. Ödeme/webhook bağlantısı bekleniyor.`);
+        }
+      } catch (err) {
+        console.error(err);
+        alert("VIP işlemi başlatılamadı.");
+      } finally {
+        confirmBtn.disabled = false;
+        confirmBtn.textContent = origText;
+      }
+    });
+  }
+
+  setVipPlan(window.selectedVipDays);
+})();
   </script>
 <div id="authModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:9999;align-items:center;justify-content:center;padding:16px;">
   <div style="width:100%;max-width:380px;background:#141821;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:20px;color:#f3f4f6;">
