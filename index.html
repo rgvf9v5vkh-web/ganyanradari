@@ -726,6 +726,12 @@ document.getElementById("vipBuyBtn")?.addEventListener("click", () => {
 
   setVipPlan(window.selectedVipDays);
 })();
+    document.addEventListener("pointerdown", (e) => {
+  const m = document.getElementById("vipPlanModal");
+  if (!m || m.hidden) return;
+  const hit = e.target.closest("#vipPlanModal .gr-plan, #confirmVipPlanBtn");
+  if (hit) alert("TIKLANDI: " + (hit.dataset.days || hit.id));
+}, true);
   </script>
 <div id="authModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:9999;align-items:center;justify-content:center;padding:16px;">
   <div style="width:100%;max-width:380px;background:#141821;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:20px;color:#f3f4f6;">
