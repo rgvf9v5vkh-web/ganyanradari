@@ -242,6 +242,9 @@ body {
     const VIP_CHECKOUT_URL = "https://example.com/vip-odeme";
 const VIP_API_ME_URL = "";
 let isVipActive = localStorage.getItem("vip_active") === "1";
+const SUPABASE_URL = "SENIN_SUPABASE_URL";
+const SUPABASE_ANON_KEY = "SENIN_ANON_KEY";
+const sb = window.supabase?.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 let bultenData = null;
 
 function openVipCheckout() {
@@ -249,16 +252,46 @@ function openVipCheckout() {
 }
 
 async function checkVipStatus() {
-  if (!VIP_API_ME_URL) return false;
   try {
-    const res = await fetch(VIP_API_ME_URL, { credentials: "include" });
-    if (!res.ok) return false;
-    const data = await res.json();
-    isVipActive = Boolean(data.isVip);
+    if (!sb || !SUPABASE_URL || SUPABASE_URL.includes("SENIN_SUPABASE_URL")) {
+      return false;
+    }
+
+    const { data: { session } } = await sb.auth.getSession();
+    if (!session) {
+      isVipActive = false;
+      localStorage.setItem("vip_active", "0");
+      return false;
+    }
+
+    const { data, error } = await sb
+      .from("profiles")
+      .select("vip_until")
+      .eq("id", session.user.id)
+      .single();
+
+    const active = !error && data?.vip_until && new Date(data.vip_until) > new Date();
+    isVipActive = Boolean(active);
+    localStorage.setItem("vip_active", isVipActive ? "1" : "0");
     return isVipActive;
   } catch {
     return false;
   }
+}
+
+async function loginWithUsername(username, password) {
+  if (!sb) throw new Error("Supabase SDK yüklü değil.");
+  const clean = username.trim().toLowerCase();
+  const email = clean.includes("@") ? clean : `${clean}@ganyanradari.local`;
+  const { error } = await sb.auth.signInWithPassword({ email, password });
+  if (error) throw error;
+  await checkVipStatus();
+}
+
+async function logoutVip() {
+  if (sb) await sb.auth.signOut();
+  isVipActive = false;
+  localStorage.setItem("vip_active", "0");
 }
 function activateVipDemo() {
   localStorage.setItem("vip_active", "1");
